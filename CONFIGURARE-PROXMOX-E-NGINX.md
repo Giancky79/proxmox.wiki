@@ -15,9 +15,12 @@ una volta creato e configurato, avviare, da console interna accedere con root e 
 
   > curl http://ip interno ()
 
-  > nano /etc/nginx/sites-available/nome-dominio.conf
+  > nano /etc/nginx/sites-available/www.nome-dominio.conf
 
-*** PROXYPASS
+***
 
 Copiare in /etc/nginx/sites-available/www.dominio-scelto.conf il seguente file
 
+[esempio](https://github.com/Giancky79/proxmox/blob/master/proxmox.conf)
+
+***
