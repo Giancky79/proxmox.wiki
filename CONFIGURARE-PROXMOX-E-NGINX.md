@@ -10,11 +10,17 @@
 
   > dpkg-reconfigure tzdata (selezionare continente e città)
 
+  > echo "deb http://deb.debian.org/debian stretch-backports main" | tee -a /etc/apt/sources.list
+
   > apt-get install nginx
+
+  > apt-get install certbot python-certbot-nginx -t stretch-backports -y
 
   > reboot
 
-  > systemctl status nginx
+  > certbot --nginx certonly (avrete le vostre chiavi fullchain e privkey per accedere in https)
+
+  > systemctl status nginx (se segna active in verde proseguite, altrimenti avete sbagliato)
 
   > apt-get install curl
 
@@ -30,5 +36,13 @@ Copiare in /etc/nginx/sites-available/www.dominio-scelto.conf il seguente file
 
 ***
 
-  > salvate (ctrl + x), 
+  > salvate (ctrl + x)
+  
+  > ln -s /etc/nginx/sites-available/www.dominio-scelto.conf /etc/nginx/sites-enabled/www.dominio-scelto.conf 
+  
+  > nginx -t (syntax ok, proseguite, altrimenti controllate dove c'è errore)
+
+  > provate a collegarvi con dominio-scelto
+
+  > benvenuti in proxmox
 
