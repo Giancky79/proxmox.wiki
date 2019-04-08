@@ -42,7 +42,8 @@ Copiare in /etc/nginx/sites-available/www.dominio-scelto.conf il seguente file
   
   > nginx -t (syntax ok, proseguite, altrimenti controllate dove c'è errore)
 
+  > systemctl reload nginx
+
   > provate a collegarvi con dominio-scelto
 
   > benvenuti in proxmox
-
