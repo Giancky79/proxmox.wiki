@@ -1,4 +1,4 @@
-*** Creare CT (preferito debian)
+*** Creare CT (ubuntu)
   
   > aprire porte 80 e 443 verso vostro server
 
