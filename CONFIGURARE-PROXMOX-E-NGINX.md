@@ -12,6 +12,8 @@
 
   > echo "deb http://deb.debian.org/debian stretch-backports main" | tee -a /etc/apt/sources.list
 
+  > apt-get update
+
   > apt-get install nginx
 
   > apt-get install certbot python-certbot-nginx -t stretch-backports -y
