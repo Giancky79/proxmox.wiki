@@ -1,4 +1,4 @@
-*** Creare CT (ubuntu)
+*** Creare CT (Debian)
   
   > aprire porte 80 e 443 verso vostro server
 
@@ -30,7 +30,11 @@
 
   > nano /etc/nginx/conf.d/proxmox.conf
 
-  > copiare codice esempio 
+  > copiare codice [Esempio](https://github.com/Giancky79/proxmox/blob/master/proxmox.conf) 
+
+  > nginx -t (se "ok", potete proseguire)
+
+  > systemctl restart nginx
 
   > provate a collegarvi con dominio-scelto
 
