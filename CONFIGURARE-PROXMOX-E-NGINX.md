@@ -30,6 +30,8 @@
 
   > nano /etc/nginx/conf.d/proxmox.conf
 
+  > copiare codice esempio 
+
   > provate a collegarvi con dominio-scelto
 
   > benvenuti in proxmox
