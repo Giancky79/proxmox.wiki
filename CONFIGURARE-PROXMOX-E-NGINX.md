@@ -4,9 +4,7 @@
 
   > una volta creato e configurato, avviare, da console interna accedere con root e password configurata
 
-  > apt-get update
-
-  > apt-get upgrade
+  > apt update && apt upgrade && reboot
 
   > dpkg-reconfigure tzdata (selezionare continente e città)
 
