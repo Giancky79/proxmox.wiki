@@ -24,27 +24,11 @@
 
   > systemctl status nginx (se segna active in verde proseguite, altrimenti avete sbagliato)
 
-  > apt-get install curl
+  > rm /etc/nginx/conf.d/default
 
-  > curl http://ip interno (se ok, compariranno info)
+  > rm /etc/nginx/sites-enabled/default
 
-  > nano /etc/nginx/sites-available/www.nome-dominio.conf 
-
-***
-
-Copiare in /etc/nginx/sites-available/www.dominio-scelto.conf il seguente file
-
-[esempio](https://github.com/Giancky79/proxmox/blob/master/proxmox.conf)
-
-***
-
-  > salvate (ctrl + x)
-  
-  > ln -s /etc/nginx/sites-available/www.dominio-scelto.conf /etc/nginx/sites-enabled/www.dominio-scelto.conf 
-  
-  > nginx -t (syntax ok, proseguite, altrimenti controllate dove c'è errore)
-
-  > systemctl reload nginx
+  > nano /etc/nginx/conf.d/proxmox.conf
 
   > provate a collegarvi con dominio-scelto
 
