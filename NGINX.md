@@ -1,9 +1,7 @@
-*** Creare CT (Debian)
+*** Creare CT (Debian 9)
   
-  > aprire porte 80 e 443 verso vostro server
-
-  > una volta creato e configurato, avviare, da console interna accedere con root e password configurata
-
+  > portforwarding porte 80 e 443 verso vostro CT Nginx
+  
   > apt update && apt upgrade && reboot
 
   > dpkg-reconfigure tzdata (selezionare continente e città)
@@ -34,6 +32,4 @@
 
   > systemctl restart nginx
 
-  > provate a collegarvi con dominio-scelto
-
-  > benvenuti in proxmox
+provate a collegarvi con dominio-scelto, se correttamente configurato benvenuti in proxmox
