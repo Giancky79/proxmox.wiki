@@ -1,11 +1,11 @@
-## Creare un container che sarà la base per tutti i docker, clonandolo con template ubuntu 18.04
-# Bisogna flaggare in Features:
+# Creare un container che sarà la base per tutti i docker, clonandolo con template ubuntu 18.04
+### Bisogna flaggare in Features:
 
   > keyctl
 
   > Nesting
 
-# Avviate
+### Avviate
 
   > apt update -y && apt upgrade -y && reboot
 
@@ -21,4 +21,4 @@
 
   > systemctl status docker 
 
-# In caso di (enable) verde, proseguite, altrimenti qualcosa è andato storto
+### In caso di (enable) verde, proseguite, altrimenti qualcosa è andato storto
