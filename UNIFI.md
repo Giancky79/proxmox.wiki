@@ -15,3 +15,5 @@
   > apt update
 
   > `apt install unifi`
+
+ ora potete accedere con https://ip-ct:8443
