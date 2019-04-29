@@ -6,4 +6,4 @@
 
   > apt update
 
-  > apt install 
+  > apt install apt-transport-https gnupg2
