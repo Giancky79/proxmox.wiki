@@ -1,4 +1,4 @@
-*** Creare CT (Debian 9)
+### Creare CT (Debian 9)
   
   > portforwarding porte 80 e 443 verso vostro CT Nginx
   
@@ -32,8 +32,8 @@
 
   > systemctl restart nginx
 
-# Per il rinnovo automatico inserire questa stringa
+### Per il rinnovo automatico inserire questa stringa
  
   > certbot renew --dry-run
 
-# provate a collegarvi con dominio-scelto, se correttamente configurato benvenuti in proxmox
+### provate a collegarvi con dominio-scelto, se correttamente configurato benvenuti in proxmox
