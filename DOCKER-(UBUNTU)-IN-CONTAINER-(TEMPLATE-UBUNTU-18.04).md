@@ -1,4 +1,5 @@
-## Creare un container (template ubuntu 18.04) che sarà la base per tutti i docker, clonandolo
+## Sarà la base per tutti i docker (base ubuntu), clonandolo
+
 ### Bisogna flaggare in Features:
 
   > keyctl
