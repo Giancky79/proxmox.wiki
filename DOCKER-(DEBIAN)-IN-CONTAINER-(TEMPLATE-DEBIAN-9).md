@@ -1,6 +1,6 @@
 ## Sarà la base per tutti i docker (base ubuntu), clonandolo
 
-### Bisogna flaggare in Features:
+### Bisogna flaggare in Features (tenere attivo unprivileged, altrimenti non saranno attivi):
 
   > keyctl
 
@@ -22,3 +22,4 @@
 
   > systemctl status docker
 
+### se è verde proseguite, se rosso avete sbagliato qualcosa
