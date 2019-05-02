@@ -22,4 +22,4 @@
 
   > systemctl status docker 
 
-### In caso di (enable) verde, proseguite, altrimenti qualcosa è andato storto
+### se è verde proseguite, se rosso avete sbagliato qualcosa
