@@ -23,17 +23,3 @@
   > systemctl status docker 
 
 ### se è verde proseguite, se rosso avete sbagliato qualcosa
-
-
-
-docker run -d \
---name="hass" \
---restart on-failure \
--v /home/hass_config:/config \
--e "TZ=Europe/Rome" \
--p 8123:8123 \
-homeassistant/intel-nuc-homeassistant
-
-
-
-homeassistant/amd64-hassio-supervisor
