@@ -11,6 +11,7 @@
 
 ### Partenza con un hdd vuoto (ad esempio sdb)
 
+Da Proxmox, sotto disks, selezionate l'sdx da inserire, selezionate initialize disk 
 
 *** Cambiare password CT
   > da terminale interno proxmox
