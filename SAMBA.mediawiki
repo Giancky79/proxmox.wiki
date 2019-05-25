@@ -1,0 +1,38 @@
+CONTAINER (TEMPLATE UBUNTU 19.04)
+
+  apt update -y && apt upgrade -y && reboot
+
+  apt install samba
+
+  mv /etc/samba/smb.conf /etc/samba/smb.conf.bak
+
+  nano /etc/samba/smb.conf
+
+***
+  [global]
+      workgroup = WORKGROUP
+      server string = Samba Server %v
+      netbios name = debian
+      security = user
+      map to guest = bad user
+      dns proxy = no
+***
+
+***
+  [allusers]
+      comment = All Users
+      path = /home/shares/allusers
+      valid users = @users
+      force group = users
+      create mask = 0660
+      directory mask = 0771
+      writable = yes
+***
+
+  > adduser (nome) (verrà creato la cartella in home con nome)
+
+  > smbpasswd -a (nome)
+
+  ># mkdir -p /home/shares/allusers
+ chown -R root:users /home/shares/allusers/
+# chmod -R ug+rwx,o+rx-w /home/shares/allusers/
