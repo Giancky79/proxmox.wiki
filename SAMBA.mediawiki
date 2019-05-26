@@ -22,17 +22,49 @@ CONTAINER (TEMPLATE UBUNTU 19.04)
   [allusers]
       comment = All Users
       path = /home/shares/allusers
-      valid users = @users
+      valid users = nome-utente (, nome-utente in caso di più utenze)
       force group = users
       create mask = 0660
       directory mask = 0771
       writable = yes
 ***
+    
+***
+  [guest]
+     comment = Guests
+     path = /home/shares/guest
+     force group = users
+     create mask = 0660
+     directory mask = 0771
+     browsable =yes
+     writable = yes
+     guest ok = yes
+***
 
-  > adduser (nome) (verrà creato la cartella in home con nome)
+***
+  [homes]
+     comment = Home Directories
+     browseable = no
+     valid users = %S
+     writable = yes
+     create mask = 0700
+     directory mask = 0700
+***
 
-  > smbpasswd -a (nome)
+  mkdir -p /home/shares/allusers
+  chown -R root:users /home/shares/allusers/
+  chmod -R ug+rwx,o+rx-w /home/shares/allusers/
 
-  ># mkdir -p /home/shares/allusers
- chown -R root:users /home/shares/allusers/
-# chmod -R ug+rwx,o+rx-w /home/shares/allusers/
+  mkdir -p /home/shares/guest
+  chown -R root:users /home/shares/guest/
+  chmod -R ug+rwx,o+rx-w /home/shares/guest/
+
+Impostazione di un utente già esistente
+
+  adduser nome-utente users
+
+Creazione di un nuovo utente:
+  
+  useradd nome-utente -m -G users
+  passwd nome-utente
+  smbpasswd -a nome-utente
