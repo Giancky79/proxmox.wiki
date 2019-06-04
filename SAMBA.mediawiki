@@ -13,7 +13,7 @@ CONTAINER (TEMPLATE UBUNTU 19.04)
   chmod -R ug+rwx,o+rx-w /home/shares/guest/
 
 
-  mv /etc/samba/smb.conf /etc/samba/smb.conf.bak
+  cp /etc/samba/smb.conf /etc/samba/smb.conf.bak
 
   nano /etc/samba/smb.conf
 
