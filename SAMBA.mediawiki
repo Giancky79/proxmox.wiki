@@ -2,7 +2,16 @@ CONTAINER (TEMPLATE UBUNTU 19.04)
 
   apt update -y && apt upgrade -y && reboot
 
-  apt install samba
+  apt install libcups2 samba samba-common cups
+
+  mkdir -p /home/shares/allusers
+  chown -R root:users /home/shares/allusers/
+  chmod -R ug+rwx,o+rx-w /home/shares/allusers/
+
+  mkdir -p /home/shares/guest
+  chown -R root:users /home/shares/guest/
+  chmod -R ug+rwx,o+rx-w /home/shares/guest/
+
 
   mv /etc/samba/smb.conf /etc/samba/smb.conf.bak
 
@@ -10,11 +19,11 @@ CONTAINER (TEMPLATE UBUNTU 19.04)
 
 ***
   [global]
-      workgroup = WORKGROUP
-      server string = Samba Server %v
-      netbios name = debian
-      security = user
-      map to guest = bad user
+      workgroup = WORKGROUP 
+      server string = Samba Server %v  (nome che compare quando si farà print list e %v la versione)
+      netbios name = debian (nome che comparirà nella rete)
+      security = user (nel caso di server file)
+      map to guest = Never (Bad User - Bad Password - Bad Uid, questi tre rigettano nella cartella guest) 
       dns proxy = no
 ***
   [allusers]
@@ -45,13 +54,7 @@ CONTAINER (TEMPLATE UBUNTU 19.04)
      directory mask = 0700
 ***
 
-  mkdir -p /home/shares/allusers
-  chown -R root:users /home/shares/allusers/
-  chmod -R ug+rwx,o+rx-w /home/shares/allusers/
-
-  mkdir -p /home/shares/guest
-  chown -R root:users /home/shares/guest/
-  chmod -R ug+rwx,o+rx-w /home/shares/guest/
+systemctl restart smbd.service
 
 Impostazione di un utente già esistente
 
