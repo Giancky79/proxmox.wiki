@@ -20,10 +20,14 @@ CONTAINER (TEMPLATE UBUNTU 19.04)
 ***
   [global]
       workgroup = WORKGROUP 
-      server string = Samba Server %v  (nome che compare quando si farà print list e %v la versione)
-      netbios name = debian (nome che comparirà nella rete)
-      security = user (nel caso di server file)
-      map to guest = Never (Bad User - Bad Password - Bad Uid, questi tre rigettano nella cartella guest) 
+      server string = Samba Server %v  
+      #(nome che compare quando si farà print list e %v la versione)
+      netbios name = debian 
+      #(nome che comparirà nella rete)
+      security = user 
+      #(nel caso di server file)
+      map to guest = Bad User
+      #(Bad User - Bad Password - Bad Uid, questi tre rigettano nella cartella guest) 
       dns proxy = no
 ***
   [allusers]
