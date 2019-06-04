@@ -65,6 +65,6 @@ Impostazione di un utente già esistente
 
 Creazione di un nuovo utente:
   
-  useradd nome-utente -m -G users
+  useradd nome-utente -m -G users ('-m' creerà la directory home/nome-utente, '-G users' creerà il gruppo users)
   passwd nome-utente
   smbpasswd -a nome-utente
