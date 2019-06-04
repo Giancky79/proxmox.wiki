@@ -63,8 +63,12 @@ Impostazione di un utente già esistente
 
   adduser nome-utente users
 
+Cambiare password di un utente già esistente
+
+  passwd nome-utente
+
 Creazione di un nuovo utente:
   
   useradd nome-utente -m -G users ('-m' creerà la directory home/nome-utente, '-G users' creerà il gruppo users)
-  passwd nome-utente
+  
   smbpasswd -a nome-utente
