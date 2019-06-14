@@ -2,7 +2,7 @@ CONTAINER (TEMPLATE UBUNTU 19.04)
 
   apt update -y && apt upgrade -y && reboot
 
-  apt install libcups2 samba samba-common cups
+  apt install samba
 
   mkdir -p /home/shares/allusers
   chown -R root:users /home/shares/allusers/
