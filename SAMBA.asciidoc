@@ -66,3 +66,11 @@ Creazione di un nuovo utente:
   useradd nome-utente -m -G users ('-m' creerà la directory home/nome-utente, '-G users' creerà il gruppo users)
   
   smbpasswd -a nome-utente
+
+lista gruppi
+
+  groups
+
+lista utenti in gruppo
+  
+  groups nome-gruppo
