@@ -9,9 +9,23 @@
 
 # Aggiungere e formattare disco con proxmox
 
-### Partenza con un hdd vuoto (ad esempio sdb)
+### Partenza con un hdd vuoto
 
-Da Proxmox, sotto disks, selezionate l'sdx da inserire, selezionate initialize disk 
+Da Proxmox, sotto disks, selezionate l'hdd ed in fine selezionate 'Initialize Disk with GPT'
+
+### Partenza con un hdd da formattare
+
+Da proxmox, sotto disk cercare l'hdd da formattare
+
+Da terminale, digitare:
+
+cfdisk /dev/sdx   (inserire la lettera corrispondente al posto della x)
+
+selezionare tutte le sotto partizioni se ci sono ed eliminatele andando sulla voce < delete > uno per uno
+
+confermate con < write > ed in fine < quit >
+
+proseguite con 'partenza con un hdd vuoto'
 
 *** Cambiare password CT
   > da terminale interno proxmox
