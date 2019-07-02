@@ -53,17 +53,15 @@ CONTAINER (TEMPLATE UBUNTU 19.04)
 
 systemctl restart smbd.service
 
-Impostazione di un utente già esistente
+Creazione di un gruppo
 
-  adduser nome-utente users
-
-Cambiare password di un utente già esistente
-
-  passwd nome-utente
+  groupadd users
 
 Creazione di un nuovo utente:
   
   useradd nome-utente -m -G users ('-m' creerà la directory home/nome-utente, '-G users' creerà il gruppo users)
+
+Creazione password utente
   
   smbpasswd -a nome-utente
 
