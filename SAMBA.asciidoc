@@ -2,56 +2,26 @@ CONTAINER (TEMPLATE UBUNTU 19.04)
 
   apt update -y && apt upgrade -y && reboot
 
-  apt install libcups2 samba samba-common cups
+  apt install samba
 
-  mkdir -p /home/shares/allusers
-  chown -R root:users /home/shares/allusers/
-  chmod -R ug+rwx,o+rx-w /home/shares/allusers/
+  cp /etc/samba/smb.conf /etc/samba/smb.conf_backup
+ 
+  grep -v -E "^#|^;" /etc/samba/smb.conf_backup | grep . > /etc/samba/smb.conf
 
-  mkdir -p /home/shares/guest
-  chown -R root:users /home/shares/guest/
-  chmod -R ug+rwx,o+rx-w /home/shares/guest/
+  mkdir -p /percorso/directory/
+  chown -R root:users /percorso/directory/
+  chmod -R ug+rwx,o+rx-w /percorso/directory/
 
+  [public]
+  comment = public anonymous access
+  path = /var/samba/
+  browsable =yes
+  create mask = 0660
+  directory mask = 0771
+  writable = yes
+  guest ok = yes
 
-  cp /etc/samba/smb.conf /etc/samba/smb.conf.bak
-
-  nano /etc/samba/smb.conf
-
-  [global]
-    workgroup = WORKGROUP
-    server string = Samba Server %v
-    netbios name = nome_della_macchina_debian
-    security = user
-    map to guest = bad user
-    dns proxy = no
-
-  [allusers]
-    comment = All Users
-    path = /home/shares/allusers
-    valid users = @users
-    force group = users
-    create mask = 0660
-    directory mask = 0771
-    writable = yes
-
-  [guest]
-    comment = Guests
-    path = /home/shares/guest
-    force group = users
-    create mask = 0660
-    directory mask = 0771
-    browsable =yes
-    writable = yes
-    guest ok = yes
-
-  [homes]
-    comment = Home Directories
-    browseable = No
-    create mask = 0700
-    directory mask = 0700
-    valid users = %S
-
-systemctl restart smbd.service
+  systemctl restart smbd.service
 
 Creazione di un gruppo
 
