@@ -1,4 +1,4 @@
-CONTAINER (TEMPLATE UBUNTU 19.04)
+CONTAINER (TEMPLATE DEBIAN 9.X)
 
   apt update -y && apt upgrade -y && reboot
 
