@@ -13,6 +13,8 @@
 
 Da Proxmox, sotto disks, selezionate l'hdd ed in fine selezionate 'Initialize Disk with GPT'
 
+selezionare la tipologia da creare (LVM, LVM-Thin, Directory, ZFS)
+
 ### Partenza con un hdd da formattare
 
 Da proxmox, sotto disk cercare l'hdd da formattare
