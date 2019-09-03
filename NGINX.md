@@ -24,14 +24,17 @@
 
   > rm /etc/nginx/sites-enabled/default
 
+### Indicazioni per proxmox
+
   > nano /etc/nginx/conf.d/proxmox.conf
 
   > copiare codice [Proxmox](https://github.com/Giancky79/proxmox/blob/master/proxmox.conf) 
-    se volete per proxmox
+
+### Indicazioni per più destinazioni attraverso un solo indirizzo
   
   > nano /etc/nginx/conf.d/diverse_destinazioni.conf
 
-  > copiare codice [Un solo indirizzo per più destinazioni](https://github.com/Giancky79/proxmox/blob/master/proxmox.conf)
+  > copiare codice [Un indirizzo per più destinazioni]https://github.com/Giancky79/proxmox/blob/master/multi_sites.conf)
 
   > nginx -t (se "ok", potete proseguire)
 
