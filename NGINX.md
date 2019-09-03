@@ -26,7 +26,12 @@
 
   > nano /etc/nginx/conf.d/proxmox.conf
 
-  > copiare codice [Esempio](https://github.com/Giancky79/proxmox/blob/master/proxmox.conf) 
+  > copiare codice [Proxmox](https://github.com/Giancky79/proxmox/blob/master/proxmox.conf) 
+    se volete per proxmox
+  
+  > nano /etc/nginx/conf.d/diverse_destinazioni.conf
+
+  > copiare codice [Un solo indirizzo per più destinazioni](https://github.com/Giancky79/proxmox/blob/master/proxmox.conf)
 
   > nginx -t (se "ok", potete proseguire)
 
