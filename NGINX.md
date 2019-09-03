@@ -30,7 +30,7 @@
 
   > copiare codice [Proxmox](https://github.com/Giancky79/proxmox/blob/master/proxmox.conf) 
 
-### Indicazioni per più destinazioni attraverso un solo indirizzo
+### Indicazioni per un indirizzo con più destinazioni
   
   > nano /etc/nginx/conf.d/diverse_destinazioni.conf
 
