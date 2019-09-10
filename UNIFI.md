@@ -1,4 +1,4 @@
- Contenitore LXC con Template Ubuntu (19.04)
+ Contenitore LXC con Template Debian 9
 
   > apt update && apt install ca-certificates apt-transport-https
 
@@ -9,6 +9,10 @@
   > apt update
 
   > apt install unifi
+ 
+  > wget -qO - https://www.mongodb.org/static/pgp/server-4.2.asc | apt-key add -
+
+  > echo "deb http://repo.mongodb.org/apt/debian stretch/mongodb-org/4.2 main" | tee /etc/apt/sources.list.d/mongodb-org-4.2.list
   
   > apt install mongodb
 
