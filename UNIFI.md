@@ -17,5 +17,21 @@
   > apt update
   
   > apt install mongodb-org -y
+  
+  ## In caso di errore : 
+  
+***
+
+  dpkg: error processing archive /var/cache/apt/archives/mongodb-org-tools_4.2.0_amd64.deb (--unpack):
+  trying to overwrite '/usr/bin/bsondump', which is also in package mongo-tools 3.2.11-1+b2
+  dpkg-deb: error: subprocess paste was killed by signal (Broken pipe)
+
+***
+
+  > dpkg -i --force-all /var/cache/apt/archives/mongodb-org-tools_4.2.0_amd64.deb
+
+  > apt install mongodb-org -y
+
+  > apt autoremove
 
 ### ora potete accedere con https://ip-ct:8443
