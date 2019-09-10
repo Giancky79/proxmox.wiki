@@ -9,5 +9,7 @@
   > apt update
 
   > apt install unifi
+  
+  > apt install mongodb
 
 ### ora potete accedere con https://ip-ct:8443
