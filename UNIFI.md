@@ -14,6 +14,8 @@
 
   > echo "deb http://repo.mongodb.org/apt/debian stretch/mongodb-org/4.2 main" | tee /etc/apt/sources.list.d/mongodb-org-4.2.list
   
-  > apt install mongodb
+  > apt update
+  
+  > apt install mongodb-org -y
 
 ### ora potete accedere con https://ip-ct:8443
