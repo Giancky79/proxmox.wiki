@@ -89,3 +89,5 @@ cd  /var/www/html/nextcloud
 wget https://download.nextcloud.com/server/installer/setup-nextcloud.php
 
 chown www-data:www-data setup-nextcloud.php
+
+## Potete collegarvi e configurare attraverso http://ip-contenitore/setup-nextcloud.php
