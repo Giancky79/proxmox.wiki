@@ -1,4 +1,4 @@
-### Creare CT (Debian 9)
+### Creare CT (Debian 10)
   
   > portforwarding porte 80 e 443 verso vostro CT Nginx
   
@@ -6,13 +6,13 @@
 
   > dpkg-reconfigure tzdata (selezionare continente e città)
 
-  > echo "deb http://deb.debian.org/debian stretch-backports main" | tee -a /etc/apt/sources.list
+  >
 
-  > apt-get update
+  > apt update
 
-  > apt-get install nginx
+  > apt install nginx
 
-  > apt-get install certbot python-certbot-nginx -t stretch-backports -y
+  > apt install certbot python-certbot-nginx
 
   > reboot
 
