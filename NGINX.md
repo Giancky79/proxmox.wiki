@@ -34,7 +34,7 @@
   
   > nano /etc/nginx/conf.d/diverse_destinazioni.conf
 
-  > copiare codice [Un indirizzo per più destinazioni]https://github.com/Giancky79/proxmox/blob/master/multi_sites.conf)
+  > copiare codice [Un indirizzo per più destinazioni](https://github.com/Giancky79/proxmox/blob/master/multi_sites.conf)
 
   > nginx -t (se "ok", potete proseguire)
 
