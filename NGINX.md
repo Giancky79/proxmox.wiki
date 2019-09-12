@@ -20,9 +20,7 @@
 
   > systemctl status nginx (se segna active in verde proseguite, altrimenti avete sbagliato)
 
-  > rm /etc/nginx/conf.d/default
-
-  > rm /etc/nginx/sites-enabled/default
+  > rm /etc/nginx/conf.d/default.conf
 
 ### Indicazioni per proxmox
 
