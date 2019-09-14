@@ -22,16 +22,16 @@ exit
 
   > cd /tmp
 
-  > wget https://download.nextcloud.com/server/releases/nextcloud-16.0.4.zip
+  > wget https://download.nextcloud.com/server/releases/latest.zip
 
   > cd /var/www/html
 
-  > unzip /tmp/nextcloud-16.0.4.zip
+  > unzip /tmp/latest.zip
 
   > chown -R www-data:www-data nextcloud
 
   > chmod -R 755 nextcloud
 
-  > rm -f /tmp/nextcloud-16.0.4.zip
+  > rm -f /tmp/latest.zip
 
 ## collegarsi con http://ip-contenitore/nextcloud/
