@@ -11,3 +11,7 @@
   > pihole -a -p
 
 ## La lista per bloccare
+
+## Per aggiornare PiHole
+
+  > pihole -up
