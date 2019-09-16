@@ -1,5 +1,5 @@
-### Creare CT (Debian 10)
-  
+### Contenitore lxc con base debian 10
+
   > portforwarding porte 80 e 443 verso vostro CT Nginx
   
   > apt update && apt upgrade && reboot
