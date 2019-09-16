@@ -4,9 +4,13 @@
   
   > apt update && apt upgrade && reboot
 
-  > dpkg-reconfigure tzdata (selezionare continente e città)
+  > dpkg-reconfigure tzdata #(selezionare continente e città)
 
   > apt install -y nginx
+
+  > rm /etc/nginx/conf.d/default
+
+  > rm /etc/nginx/sites-enabled/default
 
   > apt install -y certbot python-certbot-nginx
 
