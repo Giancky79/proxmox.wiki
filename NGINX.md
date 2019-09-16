@@ -6,11 +6,7 @@
 
   > dpkg-reconfigure tzdata (selezionare continente e città)
 
-  >
-
-  > apt update
-
-  > apt install nginx
+  > apt install -y nginx
 
   > apt install certbot python-certbot-nginx
 
