@@ -12,11 +12,9 @@
 
   > reboot
 
-  > certbot --nginx certonly (avrete le vostre chiavi fullchain e privkey per accedere in https)
+  > certbot --nginx certonly #(avrete le vostre chiavi fullchain e privkey per accedere in https)
 
-  > systemctl status nginx (se segna active in verde proseguite, altrimenti avete sbagliato)
-
-  > rm /etc/nginx/conf.d/default.conf
+  > systemctl status nginx #(se segna active in verde proseguite, altrimenti avete sbagliato)
 
 ### Indicazioni per proxmox
 
@@ -39,14 +37,3 @@
   > certbot renew --dry-run
 
 ### provate a collegarvi con dominio-scelto, se correttamente configurato benvenuti in proxmox
-
-Debian 10
-
-  > apt install -y gnupg2 curl
-
-    cat <<EOF >> /etc/apt/sources.list.d/nginx.list
-    deb http://nginx.org/packages/debian/ buster nginx
-    deb-src http://nginx.org/packages/debian/ buster nginx
-    EOF
-
-  > curl -L https://nginx.org/keys/nginx_signing.key | apt-key add -
