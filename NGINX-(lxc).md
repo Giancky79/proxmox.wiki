@@ -8,8 +8,6 @@
 
   > apt install -y nginx
 
-  > rm /etc/nginx/conf.d/default
-
   > rm /etc/nginx/sites-enabled/default
 
   > apt install -y certbot python-certbot-nginx
