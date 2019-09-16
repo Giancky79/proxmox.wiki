@@ -8,7 +8,7 @@
 
   > apt install -y nginx
 
-  > apt install certbot python-certbot-nginx
+  > apt install -y certbot python-certbot-nginx
 
   > reboot
 
