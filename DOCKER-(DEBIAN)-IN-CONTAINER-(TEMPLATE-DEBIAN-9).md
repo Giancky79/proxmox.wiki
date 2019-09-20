@@ -23,3 +23,9 @@
   > systemctl status docker
 
 ### se è verde proseguite, se rosso avete sbagliato qualcosa
+
+### N.B. attualmente con proxmox per avviare docker in lxc bisogna mettere in 
+
+  > nano /etc/pve/lxc/xxx.conf #(xxx è il numero di contenitore)
+
+  > `lxc.apparmor.raw: mount,`
