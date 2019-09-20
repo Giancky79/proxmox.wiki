@@ -1,4 +1,4 @@
-## Sarà la base per tutti i docker (base ubuntu), clonandolo
+## Sarà la base per tutti i docker (base debian), clonandolo
 
 ### Bisogna flaggare in Features (tenere attivo unprivileged, altrimenti non saranno attivi):
 
@@ -18,7 +18,7 @@
 
   > apt update
 
-  > apt install docker-ce
+  > apt install -y docker-ce
 
   > systemctl status docker
 
