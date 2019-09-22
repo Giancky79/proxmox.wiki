@@ -5,7 +5,6 @@ da non confondere con Hassio
 `--name hass`
 `--restart always`
 `-v /root/docker/hass:/hass-config`
-`-v /etc/localtime:/etc/localtime:ro`
 `-p 8123:8123`
 `homeassistant/home-assistant`
 
@@ -16,6 +15,5 @@ da non confondere con Hassio
 `--restart always`
 `-p 1880:1880`
 `-u 0:0`
-`-v /etc/localtime:/etc/localtime:ro`
 `-v /root/docker/hass/node-red:/data`
 `nodered/node-red-docker:latest`
