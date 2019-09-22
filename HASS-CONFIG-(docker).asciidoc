@@ -1,9 +1,16 @@
 
+----
+docker run -d --name configurator --restart always -v /root/docker/hass:/hass-config -v /root/docker/configurator:/config -p 3218:3218 causticlab/hass-configurator-docker:x86_64
+----
 
-docker run -d --name configurator --restart always -v /root/docker/hass:/config -v /root/docker/configurator:/hass-config -p 3218:3218 causticlab/hass-configurator-docker:x86_64
+Una volta avviato, collegandovi all'ip-lcx:3218, nella cartella config, copiate [settings.conf], modificando 
 
+"HASS_API": "http://ip-ha:port-ha/api/",
+"HASS_API_PASSWORD": "token-hassio",
+"USERNAME": "user",
+"PASSWORD": "password",
 
-
+----
 {
     "LISTENIP": "0.0.0.0",
     "PORT": 3218,
@@ -30,3 +37,4 @@ docker run -d --name configurator --restart always -v /root/docker/hass:/config 
     "ENV_PREFIX": "HC_",
     "NOTIFY_SERVICE": "persistent_notification.create"
 }
+----
