@@ -1,40 +1,14 @@
+Con questo contenitore potrete modificare i file di Home Assistant
 
 ----
 docker run -d --name configurator --restart always -v /root/docker/hass:/hass-config -v /root/docker/configurator:/config -p 3218:3218 causticlab/hass-configurator-docker:x86_64
 ----
 
-Una volta avviato, collegandovi all'ip-lcx:3218, nella cartella config, copiate [settings.conf], modificando 
+Una volta avviato, collegandovi all'ip-lcx:3218, nella cartella config, copiate https://github.com/Giancky79/proxmox/blob/master/settings.conf[settings.conf], modificando 
 
+----
 "HASS_API": "http://ip-ha:port-ha/api/",
 "HASS_API_PASSWORD": "token-hassio",
 "USERNAME": "user",
 "PASSWORD": "password",
-
-----
-{
-    "LISTENIP": "0.0.0.0",
-    "PORT": 3218,
-    "GIT": true,
-    "BASEPATH": "/hass-config",
-    "ENFORCE_BASEPATH": false,
-    "SSL_CERTIFICATE": null,
-    "SSL_KEY": null,
-    "IGNORE_SSL": false,
-    "HASS_API": "http://ip-ha:port-ha/api/",
-    "HASS_WS_API": null,
-    "HASS_API_PASSWORD": "token-hassio",
-    "USERNAME": "user",
-    "PASSWORD": "password",
-    "ALLOWED_NETWORKS": [],
-    "ALLOWED_DOMAINS": [],
-    "BANNED_IPS": [],
-    "BANLIMIT": 0,
-    "IGNORE_PATTERN": ["__pycache__"],
-    "DIRSFIRST": false,
-    "SESAME": null,
-    "SESAME_TOTP_SECRET": null,
-    "VERIFY_HOSTNAME": null,
-    "ENV_PREFIX": "HC_",
-    "NOTIFY_SERVICE": "persistent_notification.create"
-}
 ----
