@@ -9,6 +9,8 @@
 ### Avviate
 
   > apt update -y && apt upgrade -y && reboot
+
+  > dpkg-reconfigure tzdata
  
   > apt install apt-transport-https ca-certificates curl gnupg2 software-properties-common
 
