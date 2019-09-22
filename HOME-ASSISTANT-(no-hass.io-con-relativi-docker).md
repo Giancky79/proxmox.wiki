@@ -5,7 +5,7 @@ da non confondere con Hassio
 `--name hass \`
 `--restart always \`
 `-v /root/docker/hass:/hass-config \`
-`-e TZ=Continente/Capitale \`
+`-v /etc/localtime:/etc/localtime:ro \`
 `-p 8123:8123 \`
 `homeassistant/home-assistant`
 
