@@ -12,6 +12,8 @@ CONTAINER (TEMPLATE DEBIAN 9.X)
   chown -R root:users /percorso/directory/
   chmod -R ug+rwx,o+rx-w /percorso/directory/
 
+  nano /etc/samba/smb.conf
+
   [public]
   comment = public anonymous access
   path = /var/samba/
