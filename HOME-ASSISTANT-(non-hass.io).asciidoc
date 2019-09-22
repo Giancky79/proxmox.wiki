@@ -4,7 +4,7 @@ Da non confondere con Hassio
 
 Per accedere alla cartella di Home Assistant useremo samba per transferire i quantità di file, per i singoli file useremo 
 
--------------------------------------
+
 [home_assist]
   comment = config
   path = /root/docker/homeassistant
