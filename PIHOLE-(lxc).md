@@ -4,7 +4,7 @@
 
   > apt install -y curl
 
-  > curl -sSL https://install.pi-hole.net | bash﻿
+  > curl -sSL https://install.pi-hole.net | bash
 
 ## Questa stringa per cambiare password d'accesso
 
