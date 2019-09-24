@@ -1,4 +1,4 @@
- Contenitore LXC con Template Debian 10
+ Contenitore LXC con Template Debian 9
 
   > apt update -y && apt upgrade -y && reboot
 
