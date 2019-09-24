@@ -2,7 +2,7 @@
 
   > portforwarding porte 80 e 443 verso vostro CT Nginx
   
-  > apt update && apt upgrade && reboot
+  > apt update -y && apt upgrade -y && reboot
 
   > dpkg-reconfigure tzdata #(selezionare continente e città)
 
@@ -14,7 +14,7 @@
 
   > reboot
 
-  > certbot --nginx certonly #(avrete le vostre chiavi fullchain e privkey per accedere in https)
+  > certbot certonly --nginx #(avrete le vostre chiavi fullchain e privkey per accedere in https)
 
   > systemctl status nginx #(se segna active in verde proseguite, altrimenti avete sbagliato)
 
