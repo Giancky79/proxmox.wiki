@@ -1,4 +1,4 @@
-CONTAINER (TEMPLATE DEBIAN 9.X)
+
 
   apt update -y && apt upgrade -y && reboot
 
