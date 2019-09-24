@@ -12,6 +12,26 @@
 
 ## La lista per bloccare
 
+  > https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
+
+  > https://mirror1.malwaredomains.com/files/justdomains
+
+  > https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist
+
+  > https://www.squidblacklist.org/downloads/dg-ads.acl
+
+  > https://www.squidblacklist.org/downloads/dg-malicious.acl
+
+  > https://phishing.army/download/phishing_army_blocklist_extended.txt
+
+  > https://raw.githubusercontent.com/lightswitch05/hosts/master/ads-and-tracking.txt
+
+  > https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt
+
+  Si ringrazia Andrea Draghetti, fonte di ispirazione per PiHole
+  (Fonte https://www.andreadraghetti.it/block-list-e-white-list-per-pi-hole-e-ad-blocker/)
+
+
 ## Per aggiornare PiHole
 
   > pihole -up
