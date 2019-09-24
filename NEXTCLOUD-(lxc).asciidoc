@@ -1,4 +1,4 @@
-### Container lxc con template Debian 10
+Template Debian 10
 
   > apt update -y && apt upgrade -y && reboot
 
