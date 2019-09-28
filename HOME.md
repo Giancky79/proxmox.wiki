@@ -4,6 +4,6 @@ Troverete alcuni passaggi per avere Proxmox funzionante, sicuramente ci saranno 
 Troverete "Home Assistant" con i vari contenitori da usare in docker all'interno di un contenitore lxc, vi chiederete a questo punto, - perchè usare un contenitore nel contenitore? - bella domanda, partiamo col principio che lxc e docker, sono 2 contenitori che possono eseguire all'interno dei programmi. Lxc sfrutterà le risorse dell'host come se fosse diretto nella macchina ma limitato in alcune funzioni, creando una specie di sandbox dove tutto si può fare ma nulla va a toccare le parti delicate del sistema operativo, quindi no rischi di codice malevolo nell'host. Docker ha lo stesso principio a differenza che ogni contenitore creato  "
 
 * [Home Assistant](https://github.com/Giancky79/proxmox/wiki/HOME-ASSISTANT-(non-hass.io)-(docker))
-* [Node-Red](https://github.com/Giancky79/proxmox/wiki/HOME-ASSISTANT-(non-hass.io)-(docker))
+* [Node-Red](https://github.com/Giancky79/proxmox/wiki/NODE-RED-(docker))
 * HA Dockermon
 * Portainer  
