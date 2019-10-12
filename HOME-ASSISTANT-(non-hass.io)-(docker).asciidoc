@@ -1,7 +1,7 @@
 Da non confondere con Hassio
 
 ----
-docker run -d --name hass --restart always -v /root/docker/hass:/config -p 8123:8123 --device /dev/ttyUSB0:/dev/ttyUSB0 --device /dev/ttyUSB1:/dev/ttyUSB1 --device /dev/ttyACM0:/dev/ttyACM0 homeassistant/home-assistant
+docker run -d --name hass --restart always -v /root/docker/hass:/config -p 8123:8123 --device /dev/ttyUSB0 --device /dev/ttyUSB1 --device /dev/ttyACM0 homeassistant/home-assistant
 ----
 
 Per accedere alla cartella di Home Assistant useremo samba per transferire grandi quantità di file, per i singoli file useremo https://github.com/Giancky79/proxmox/wiki/HASS-CONFIG-(docker)[hass-config]
