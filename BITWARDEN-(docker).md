@@ -4,4 +4,4 @@
 
   > docker run -d --name bitwarden -v /bw-data/:/data/ -p xx:80 bitwardenrs/server:latest
 
-  > # al posto di xx mettere porta a scelta 
+  > #al posto di xx mettere porta a scelta 
