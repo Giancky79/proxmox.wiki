@@ -1,0 +1,1 @@
+  > docker run -d --name esphome --restart always -p 6052:6052 --device /dev/ttyUSB0 --device /dev/ttyUSB1 -v /root/docker/hass/esphome:/config esphome/esphome
