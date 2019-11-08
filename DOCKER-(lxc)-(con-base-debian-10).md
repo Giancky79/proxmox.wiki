@@ -28,6 +28,18 @@
 
 ### N.B. attualmente con proxmox per avviare docker in lxc bisogna mettere in 
 
-  > nano /etc/pve/lxc/xxx.conf #(xxx è il numero di contenitore)
+  > nano /etc/pve/nodes/pve/lxc/xxx.conf #(xxx è il numero di contenitore)
 
   > `lxc.apparmor.raw: mount,`
+
+### Per condividere le USB all'interno dei vari docker andremo ad aggiungere queste righe dentro il file di configurazione di Proxmox attraverso la shell (non la console del contenitore)
+
+  > nano /etc/pve/nodes/pve/lxc/xxx.conf #(xxx è il numero di contenitore) 
+
+  > `lxc.cgroup.devices.allow: c 189:* rw`
+
+  > `lxc.mount.entry: /dev/ttyUSB0 dev/ttyUSB0 none bind,optional,create=file`
+
+  > `lxc.mount.entry: /dev/ttyUSB1 dev/ttyUSB1 none bind,optional,create=file`
+
+  > `lxc.mount.entry: /dev/ttyACM0 dev/ttyACM0 none bind,optional,create=file`
