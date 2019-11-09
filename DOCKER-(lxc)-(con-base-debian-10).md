@@ -45,3 +45,6 @@
   > `lxc.mount.entry: /dev/ttyUSB1 dev/ttyUSB1 none bind,optional,create=file`
 
   > `lxc.mount.entry: /dev/ttyACM0 dev/ttyACM0 none bind,optional,create=file`
+
+
+#lxc.apparmor.profile: unconfined
