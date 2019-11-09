@@ -1,4 +1,4 @@
-## Sarà la base per tutti i docker (lxc con base debian 10), clonandolo
+## Sarà la base per docker (lxc con base debian 10), clonatelo per avere la base già pronta
 
 ### Bisogna flaggare in Features (tenere attivo unprivileged, altrimenti non potranno essere attivati):
 
