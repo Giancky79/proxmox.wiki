@@ -1,4 +1,4 @@
-## Contenitore lxc con docker (debian 10) e contenitore ![https://github.com/dani-garcia/bitwarden_rs](bitwarden-rs)
+## Contenitore lxc con docker (debian 10) e contenitore [bitwarden-rs](https://github.com/dani-garcia/bitwarden_rs)
 
   > apt update -y && apt upgrade -y && reboot
 
