@@ -6,7 +6,7 @@
 
   > Nesting
 
-### Avviate
+### Avviate e una volta dentro da console lanciate:
 
   > apt update -y && apt upgrade -y && reboot
 
@@ -26,15 +26,15 @@
 
 ### se è verde proseguite, se rosso avete sbagliato qualcosa
 
-### N.B. attualmente con proxmox per avviare docker in lxc bisogna mettere in 
+### N.B. attualmente (5.4)(6?), per avviare docker in lxc, bisogna aggiungere una stringa attraverso la shell di proxmox:
 
   > nano /etc/pve/nodes/pve/lxc/xxx.conf #(xxx è il numero di contenitore)
 
   > `lxc.apparmor.raw: mount,`
 
-### Per condividere le USB all'interno dei vari docker andremo ad aggiungere queste righe dentro il file di configurazione di Proxmox attraverso la shell (non la console del contenitore)
+### Per condividere le USB in lxc, bisogna aggiungere queste stringhe, nel file di configurazione del lxc, attraverso la shell di proxmox (non la console del contenitore)
 
-  > lanciare lsusb nella shell di proxmox, segnare il gruppo della usb interessato, nel mio caso è 189
+  > lanciare `lsusb` nella shell di proxmox, segnare il gruppo dell'usb interessato, nel mio caso è 189
 
   > nano /etc/pve/nodes/pve/lxc/xxx.conf #(xxx è il numero di contenitore) 
 
