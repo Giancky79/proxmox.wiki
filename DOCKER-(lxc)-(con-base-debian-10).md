@@ -1,6 +1,6 @@
 ## Sarà la base per tutti i docker (base debian), clonandolo
 
-### Bisogna flaggare in Features (tenere attivo unprivileged, altrimenti non saranno attivi):
+### Bisogna flaggare in Features (tenere attivo unprivileged, altrimenti non potranno essere attivati):
 
   > keyctl
 
