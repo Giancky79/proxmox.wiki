@@ -34,6 +34,8 @@
 
 ### Per condividere le USB all'interno dei vari docker andremo ad aggiungere queste righe dentro il file di configurazione di Proxmox attraverso la shell (non la console del contenitore)
 
+  > lanciare lsusb nella shell di proxmox, segnare il gruppo della usb interessato, nel mio caso è 189
+
   > nano /etc/pve/nodes/pve/lxc/xxx.conf #(xxx è il numero di contenitore) 
 
   > `lxc.cgroup.devices.allow: c 189:* rw`
