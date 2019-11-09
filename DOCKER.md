@@ -38,7 +38,7 @@
 
   > nano /etc/pve/nodes/pve/lxc/xxx.conf #(xxx è il numero di contenitore) 
 
-  > `lxc.cgroup.devices.allow: c 189:* rw`
+  > `lxc.cgroup.devices.allow: c 189:* rwm`
 
   > `lxc.mount.entry: /dev/ttyUSB0 dev/ttyUSB0 none bind,optional,create=file`
 
