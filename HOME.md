@@ -10,7 +10,7 @@ Troverete "Home Assistant" con i vari contenitori da usare in docker all'interno
 
 Qui la lista dei vari docker che andremo ad installare:
 
-* [Docker](https://github.com/Giancky79/proxmox/wiki/DOCKER (lxc))
+* [Docker](https://github.com/Giancky79/proxmox/wiki/DOCKER-(lxc))
 * [Home Assistant](https://github.com/Giancky79/proxmox/wiki/HOME-ASSISTANT-(non-hass.io)-(docker))
 * [Node-Red](https://github.com/Giancky79/proxmox/wiki/NODE-RED-(docker))
 * [HA Dockermon](https://github.com/Giancky79/proxmox/wiki/HA-DOCKERMON-(docker)-beta)
