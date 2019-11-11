@@ -29,9 +29,13 @@ confermate con < write > ed in fine < quit >
 
 proseguite con 'partenza con un hdd vuoto'
 
-*** Cambiare password CT
-  > da terminale interno proxmox
+ ## Cambiare password CT
+  
+ ### avviare ct e da shell proxmox
+  
   > pct enter (numero container)
+
   > passwd root
-  > mettere psw nuova
+
+ ### mettere psw nuova
 
