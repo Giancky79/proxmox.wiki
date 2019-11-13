@@ -1,8 +1,11 @@
 # Disable Commercial Repo
   > sed -i "s/^deb/\#deb/" /etc/apt/sources.list.d/pve-enterprise.list
 
-# Add PVE Community Repo
+# Add PVE Community Repo 5.X
   > echo "deb http://download.proxmox.com/debian/pve stretch pve-no-subscription" > /etc/apt/sources.list.d/pve-no-enterprise.list
+
+# Add PVE Community Repo 6.X
+  > echo "deb http://download.proxmox.com/debian/pve buster pve-no-subscription" > /etc/apt/sources.list.d/pve-no-enterprise.list
 
 # Remove startup message
   > sed -i.bak "s/data.status !== 'Active'/false/g" /usr/share/javascript/proxmox-widget-toolkit/proxmoxlib.js && systemctl restart pveproxy.service
@@ -38,4 +41,3 @@ proseguite con 'partenza con un hdd formattato'
   > passwd root
 
  ### mettere psw nuova
-
