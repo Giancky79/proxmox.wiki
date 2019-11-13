@@ -9,7 +9,7 @@
 
 # Aggiungere e formattare disco con proxmox
 
-### Partenza con un hdd vuoto
+### Partenza con un hdd formattato ext4
 
 Da Proxmox, sotto disks, selezionate l'hdd ed in fine selezionate 'Initialize Disk with GPT'
 
@@ -27,9 +27,9 @@ selezionare tutte le sotto partizioni se ci sono ed eliminatele andando sulla vo
 
 confermate con < write > ed in fine < quit >
 
-proseguite con 'partenza con un hdd vuoto'
+proseguite con 'partenza con un hdd formattato'
 
- ## Cambiare password CT
+ ##Bonus Cambiare password CT (lxc)
   
  ### avviare ct e da shell proxmox
   
