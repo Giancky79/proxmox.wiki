@@ -27,20 +27,20 @@
 
 Creazione di un gruppo
 
-  groupadd users
+  groupadd nome-gruppo
 
 Creazione di un nuovo utente:
   
-  useradd nome-utente -m -G users ('-m' creerà la directory home/nome-utente, '-G users' creerà il gruppo users)
+  useradd nome-utente -m -G nome-gruppo 
 
 Creazione password utente
   
   smbpasswd -a nome-utente
 
-lista gruppi
+Lista gruppi
 
   groups
 
-lista utenti in gruppo
+Lista utenti in gruppo
   
   groups nome-gruppo
