@@ -2,7 +2,7 @@
 
   apt update -y && apt upgrade -y && reboot
 
-  apt install samba
+  apt install samba -y
 
   cp /etc/samba/smb.conf /etc/samba/smb.conf_backup
  
