@@ -20,6 +20,8 @@
 
   > `lxc.cgroup.devices.allow: c 189:* rwm`
 
+  > `lxc.mount.entry: /dev/bus/usb dev/bus/usb none bind,optional,create=dir`
+
   > `lxc.mount.entry: /dev/ttyUSB0 dev/ttyUSB0 none bind,optional,create=file`
 
   > `lxc.mount.entry: /dev/ttyUSB1 dev/ttyUSB1 none bind,optional,create=file`
