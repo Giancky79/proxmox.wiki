@@ -35,7 +35,7 @@
 
   > dpkg-reconfigure tzdata
  
-  > apt install apt-transport-https ca-certificates curl gnupg2 software-properties-common
+  > apt install -y apt-transport-https ca-certificates curl gnupg2 software-properties-common
 
   > curl -fsSL https://download.docker.com/linux/debian/gpg | apt-key add -
 
