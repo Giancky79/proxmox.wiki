@@ -1,10 +1,9 @@
 ## Sarà la base per docker (lxc con base debian 10), clonatelo per avere la base già pronta
 
-### Bisogna flaggare in Features (tenere attivo unprivileged, altrimenti non potranno essere attivati):
+### Bisogna flaggare in Features (tenere attivo unprivileged, altrimenti non potrà essere attivato):
 
   > keyctl
 
-  > Nesting
 
 ### N.B. con proxmox 5.x, per avviare docker in lxc, bisogna aggiungere una stringa attraverso la shell di proxmox [fonte](https://forum.proxmox.com/threads/docker-in-lxc-problem-after-pve-kernel-update.56948):
 
