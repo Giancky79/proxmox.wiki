@@ -14,14 +14,17 @@
 
   nano /etc/samba/smb.conf
 
-  [public]
-  comment = public anonymous access
-  path = /var/samba/
-  browsable =yes
-  create mask = 0660
-  directory mask = 0771
-  writable = yes
-  guest ok = yes
+  [prova]
+    comment = esempio  
+    path = /root/prova
+    valid users = @users
+    force group = users
+    create mask = 0660
+    directory mask = 0771
+    writable = yes
+    guest ok = no
+    read only = no
+    browseable = yes
 
   systemctl restart smbd.service
 
