@@ -11,7 +11,7 @@
 
   > `lxc.apparmor.raw: mount,`
 
-### Per condividere le USB in lxc, bisogna aggiungere queste stringhe, nel file di configurazione del lxc, attraverso la shell di proxmox (non la console del contenitore)
+### Per condividere le USB in lxc (se avviate senza non partiranno i container che usano le usb attivate), bisogna aggiungere queste stringhe, nel file di configurazione del lxc, attraverso la shell di proxmox (non la console del contenitore)
 
   > lanciare `ls -al /dev/bus/usb` nella shell di proxmox, segnare il gruppo dell'usb interessato, nel mio caso è 189
 
