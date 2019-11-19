@@ -1,4 +1,4 @@
-## Contenitore lxc con base debian 10 
+## Contenitore lxc con base debian 10 privilegiato
 
   > portforwarding porte 80 e 443 verso vostro CT Nginx
   
