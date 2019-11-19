@@ -1,7 +1,7 @@
 Con questo contenitore potrete modificare i file di Home Assistant
 
 ----
-docker run -d --name configurator --restart always -v /root/docker/hass:/hass-config -v /root/docker/configurator:/config -p 3218:3218 causticlab/hass-configurator-docker:x86_64
+docker run -d --name configurator --restart always -v /docker/hass:/hass-config -v /docker/configurator:/config -p 3218:3218 causticlab/hass-configurator-docker:x86_64
 ----
 
 Una volta avviato, collegandovi all'ip-lcx:3218, nella cartella config, copiate https://github.com/Giancky79/proxmox/blob/master/settings.conf[settings.conf], modificando 
