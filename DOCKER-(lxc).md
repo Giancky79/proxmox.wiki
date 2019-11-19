@@ -4,6 +4,7 @@
 
   > keyctl
 
+  > nesting
 
 ### N.B. con proxmox 5.x, per avviare docker in lxc, bisogna aggiungere una stringa attraverso la shell di proxmox [fonte](https://forum.proxmox.com/threads/docker-in-lxc-problem-after-pve-kernel-update.56948):
 
