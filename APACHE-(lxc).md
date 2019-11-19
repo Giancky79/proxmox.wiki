@@ -1,4 +1,5 @@
 ## Contenitore lxc con base debian 10 privilegiato
+ prima di avviarlo in option attivare nesting
 
   > portforwarding porte 80 e 443 verso vostro CT Apache
   
