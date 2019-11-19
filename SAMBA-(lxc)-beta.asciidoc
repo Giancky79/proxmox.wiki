@@ -34,7 +34,7 @@ Creazione di un gruppo
 
 Creazione di un nuovo utente:
   
-  useradd nome-gruppo -m -G nome-utente 
+  useradd nome-utente -m -G nome-gruppo
 
 Creazione password utente
   
