@@ -1,4 +1,4 @@
-## Contenitore lxc con base debian 10  
+## Contenitore lxc con base debian 10 privilegiato 
 
   > apt update -y && apt upgrade -y && reboot
 
