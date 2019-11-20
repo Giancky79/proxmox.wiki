@@ -12,17 +12,16 @@
 
   nano /etc/samba/smb.conf
 
-  [prova]
-    comment = esempio  
-    path = /root/prova
-    valid users = @root, @users
-    force group = root, users
-    create mask = 0770
-    directory mask = 0770
-    writable = yes
-    guest ok = no
-    read only = no
-    browseable = yes
+  [nome_cartella]
+     comment = esempio  
+     path = /percorso/directory/
+     valid users = @root, @users
+     create mask = 0770
+     directory mask = 0770
+     writable = yes
+     guest ok = no
+     read only = no
+     browseable = yes
 
   systemctl restart smbd.service
 
