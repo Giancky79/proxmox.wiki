@@ -6,8 +6,6 @@
 
   cp /etc/samba/smb.conf /etc/samba/smb.conf_backup
  
-  grep -v -E "^#|^;" /etc/samba/smb.conf_backup | grep . > /etc/samba/smb.conf
-
   mkdir -p /percorso/directory/
   chown -R root:users /percorso/directory/
   chmod -R ug+rwx,o+rx-w /percorso/directory/
@@ -47,3 +45,5 @@ Lista gruppi
 Lista utenti in gruppo
   
   groups nome-gruppo
+
+#grep -v -E "^#|^;" /etc/samba/smb.conf_backup | grep . > /etc/samba/smb.conf
