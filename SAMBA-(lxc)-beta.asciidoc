@@ -16,12 +16,13 @@
      comment = esempio  
      path = /percorso/directory/
      valid users = @root, @users
-     create mask = 0770
-     directory mask = 0770
-     writable = yes
-     guest ok = no
-     read only = no
+     create mask = 0777
+     directory mask = 0777
      browseable = yes
+     writable = yes
+     read only = no
+     guest ok = no
+     guest only = no
 
   systemctl restart smbd.service
 
