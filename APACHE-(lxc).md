@@ -9,4 +9,5 @@
 
   > apt install -y apache2
 
-  >
+  > pt-get install certbot python-certbot-apache
+
