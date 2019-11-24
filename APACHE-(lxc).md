@@ -11,3 +11,4 @@
 
   > apt install -y certbot python-certbot-apache
 
+  > certbot certonly --apache
