@@ -13,6 +13,6 @@
 
   > nano /etc/apache2/sites-available/proxmox.conf
 
-  > copiare esempio con A+ (da testare con [SSLLABS](https://www.ssllabs.com/ssltest/)) 
+  > copiare [esempio](https://github.com/Giancky79/proxmox/blob/master/proxmox_apache.conf) con A+ (da testare con [SSLLABS](https://www.ssllabs.com/ssltest/)) 
 
-  > certbot
+  > lanciare 'certbot' nel terminale
