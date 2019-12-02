@@ -11,4 +11,8 @@
 
   > apt install -y certbot python-certbot-apache
 
-  > certbot certonly --apache
+  > nano /etc/apache2/sites-available/proxmox.conf
+
+  > copiare esempio con A+ (da testare con [SSLLABS](https://www.ssllabs.com/ssltest/)) 
+
+  > certbot
