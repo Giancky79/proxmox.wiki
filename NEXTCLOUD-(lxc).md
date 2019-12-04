@@ -10,6 +10,9 @@
 
   > mysql -u root -p
 
+### inserire password registrata attraverso mysql_secure_installation
+
+***
 
   CREATE DATABASE nome-database;
 
@@ -21,6 +24,7 @@
 
   exit
 
+***
 
   > cd /tmp
 
