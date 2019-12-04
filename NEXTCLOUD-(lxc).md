@@ -18,23 +18,27 @@
 
   CREATE DATABASE nome-database;
 
-  CREATE USER nome-utente@ip-nextcloud IDENTIFIED BY 'inserire-password';
+  CREATE USER 'nome-utente'@'localhost' IDENTIFIED BY 'inserire-password';
 
-  GRANT ALL PRIVILEGES ON nome-database.* TO nome-utente@ip-nextcloud;
-
+  GRANT ALL ON nome-database.* TO 'nome-utente'@'localhost';
+  
   FLUSH PRIVILEGES;
 
-  exit
+  \q
 
 ***
 
-  > wget https://download.nextcloud.com/server/releases/latest.zip -P /tmp
+  > cd /tmp
 
-  > unzip /tmp/latest.zip -d /var/www/html
+  > wget https://download.nextcloud.com/server/releases/latest.zip
 
-  > chown -R www-data:www-data /var/www/html/nextcloud
+  > cd /var/www/html
 
-  > chmod -R 755 /var/www/html/nextcloud
+  > unzip /tmp/latest.zip
+
+  > chown -R www-data:www-data nextcloud
+
+  > chmod -R 755 nextcloud
 
   > rm -f /tmp/latest.zip
 
