@@ -10,10 +10,15 @@
 
   > mysql -u root -p
 
+
   CREATE DATABASE nome-database;
+
   CREATE USER 'nome-utente'@'localhost' IDENTIFIED BY 'inserire-password';
+
   GRANT ALL PRIVILEGES ON nome-database.* TO 'nome-utente'@'localhost';
+
   FLUSH PRIVILEGES;
+
   exit
 
 
