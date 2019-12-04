@@ -13,9 +13,9 @@
 
   CREATE DATABASE nome-database;
 
-  CREATE USER 'nome-utente'@'localhost' IDENTIFIED BY 'inserire-password';
+  CREATE USER nome-utente@ip-nextcloud IDENTIFIED BY 'inserire-password';
 
-  GRANT ALL PRIVILEGES ON nome-database.* TO 'nome-utente'@'localhost';
+  GRANT ALL PRIVILEGES ON nome-database.* TO nome-utente@ip-nextcloud;
 
   FLUSH PRIVILEGES;
 
