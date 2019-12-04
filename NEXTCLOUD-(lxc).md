@@ -12,6 +12,8 @@
 
 ### inserire password registrata attraverso mysql_secure_installation
 
+### inserire i seguenti comandi, un rigo per volta
+
 ***
 
   CREATE DATABASE nome-database;
