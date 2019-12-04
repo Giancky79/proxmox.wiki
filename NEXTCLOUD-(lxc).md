@@ -28,17 +28,13 @@
 
 ***
 
-  > cd /tmp
+  > wget https://download.nextcloud.com/server/releases/latest.zip -P /tmp
 
-  > wget https://download.nextcloud.com/server/releases/latest.zip
+  > unzip /tmp/latest.zip -d /var/www/html
 
-  > cd /var/www/html
+  > chown -R www-data:www-data /var/www/html/nextcloud
 
-  > unzip /tmp/latest.zip
-
-  > chown -R www-data:www-data nextcloud
-
-  > chmod -R 755 nextcloud
+  > chmod -R 755 /var/www/html/nextcloud
 
   > rm -f /tmp/latest.zip
 
