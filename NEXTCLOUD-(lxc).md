@@ -18,7 +18,7 @@
 
   CREATE DATABASE nome-database;
 
-  GRANT ALL ON nome-database.* TO 'nome-utente'@'localhost';
+  GRANT ALL PRIVILEGES ON nome-database.* TO 'nome-utente'@'localhost';
   
   FLUSH PRIVILEGES;
 
@@ -28,15 +28,13 @@
 
   > systemctl restart apache2
 
-  > wget https://download.nextcloud.com/server/releases/latest.zip -rP /tmp
+  > wget https://download.nextcloud.com/server/releases/latest.zip -P /tmp
 
-  > unzip /tmp/latest.zip -d /var/www/html
+  > unzip /tmp/latest.zip -d /var/www
 
-  > cd /var/www/html
+  > chown -R www-data:www-data /var/www/nextcloud
 
-  > chown -R www-data:www-data nextcloud
-
-  > chmod -R 755 nextcloud
+  > chmod -R 755 /var/www/nextcloud
 
   > rm -f /tmp/latest.zip
 
