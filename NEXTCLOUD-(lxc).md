@@ -4,8 +4,6 @@
 
   > apt install -y apache2 libapache2-mod-php mariadb-server php-xml php-cli php-cgi php-mysql php-mbstring php-gd php-curl php-zip unzip
 
-  > systemctl restart apache2
-
   > mysql_secure_installation
 
   > mysql -u root -p
@@ -28,7 +26,7 @@
 
 ***
 
-  > cd /tmp
+  > systemctl restart apache2
 
   > wget https://download.nextcloud.com/server/releases/latest.zip -rP /tmp
 
