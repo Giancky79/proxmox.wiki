@@ -16,9 +16,9 @@
 
 ***
 
-  CREATE DATABASE nome-database;
-
   CREATE USER 'nome-utente'@'localhost' IDENTIFIED BY 'inserire-password';
+
+  CREATE DATABASE nome-database;
 
   GRANT ALL ON nome-database.* TO 'nome-utente'@'localhost';
   
@@ -30,11 +30,11 @@
 
   > cd /tmp
 
-  > wget https://download.nextcloud.com/server/releases/latest.zip
+  > wget https://download.nextcloud.com/server/releases/latest.zip -rP /tmp
+
+  > unzip /tmp/latest.zip -d /var/www/html
 
   > cd /var/www/html
-
-  > unzip /tmp/latest.zip
 
   > chown -R www-data:www-data nextcloud
 
