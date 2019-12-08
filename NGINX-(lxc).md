@@ -22,9 +22,9 @@
 
   > nano /etc/nginx/conf.d/proxmox.conf
 
-  > copiare codice [Proxmox](https://github.com/Giancky79/proxmox/blob/master/proxmox.conf) 
+  > copiare codice [Proxmox](https://github.com/Giancky79/proxmox/blob/master/proxmox_nginx.conf) 
 
-### Indicazioni per un indirizzo con più destinazioni
+### Indicazioni per un indirizzo con più destinazioni (non usare per ora)
   
   > nano /etc/nginx/conf.d/diverse_destinazioni.conf
 
