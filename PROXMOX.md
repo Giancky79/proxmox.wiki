@@ -1,24 +1,24 @@
-# Disable Commercial Repo
+## Disable Commercial Repo
   > sed -i "s/^deb/\#deb/" /etc/apt/sources.list.d/pve-enterprise.list
 
-# Add PVE Community Repo 5.X
+## Add PVE Community Repo 5.X
   > echo "deb http://download.proxmox.com/debian/pve stretch pve-no-subscription" > /etc/apt/sources.list.d/pve-no-enterprise.list
 
-# Add PVE Community Repo 6.X
+## Add PVE Community Repo 6.X
   > echo "deb http://download.proxmox.com/debian/pve buster pve-no-subscription" > /etc/apt/sources.list.d/pve-no-enterprise.list
 
-# Remove startup message
+## Remove startup message
   > sed -i.bak "s/data.status !== 'Active'/false/g" /usr/share/javascript/proxmox-widget-toolkit/proxmoxlib.js && systemctl restart pveproxy.service
 
 # Aggiungere e formattare disco con proxmox
 
-### Partenza con un hdd formattato ext4
+## Partenza con un hdd formattato ext4
 
 Da Proxmox, sotto disks, selezionate l'hdd ed in fine selezionate 'Initialize Disk with GPT'
 
 selezionare la tipologia da creare (LVM, LVM-Thin, Directory, ZFS)
 
-### Partenza con un hdd da formattare
+## Partenza con un hdd da formattare
 
 Da proxmox, sotto disk cercare l'hdd da formattare
 
@@ -32,12 +32,13 @@ confermate con < write > ed in fine < quit >
 
 proseguite con 'partenza con un hdd formattato'
 
- ##Bonus Cambiare password CT (lxc)
+# Bonus
+## Cambiare password CT (lxc)
   
- ### avviare ct e da shell proxmox
+### avviare ct e da shell proxmox
   
   > pct enter (numero container)
 
   > passwd root
 
- ### mettere psw nuova
+### mettere psw nuova
