@@ -6,7 +6,7 @@
 
   > nesting
 
-### N.B. con proxmox 5.x, per avviare docker in lxc, bisogna aggiungere una stringa attraverso la shell di proxmox [fonte](https://forum.proxmox.com/threads/docker-in-lxc-problem-after-pve-kernel-update.56948):
+### N.B. con proxmox 5.x (per la 6 non c'è bisogno), per avviare docker in lxc, bisogna aggiungere una stringa attraverso la shell di proxmox [fonte](https://forum.proxmox.com/threads/docker-in-lxc-problem-after-pve-kernel-update.56948):
 
   > nano /etc/pve/nodes/pve/lxc/xxx.conf #(xxx è il numero di contenitore)
 
