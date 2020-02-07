@@ -1,4 +1,4 @@
-## Contenitore lxc con base debian 10 - non privileggiato (unprivileged) 
+## Contenitore lxc con base debian 10 - non privilegiato (unprivileged) 
 
   > apt update -y && apt upgrade -y && reboot
 
