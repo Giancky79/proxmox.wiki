@@ -35,3 +35,7 @@
 ## Per aggiornare PiHole
 
   > pihole -up
+
+## Configurazione per Home Assistant o Hassio
+
+  > [Pi Hole](https://github.com/Giancky79/Hassio/tree/master/packages/pihole)
