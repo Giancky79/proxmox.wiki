@@ -17,6 +17,8 @@
 
   > apachectl -t
 
+  > a2ensite proxmox.conf
+
   > systemctl reload apache2 
 
   > lanciare 'certbot' nel terminale
