@@ -11,7 +11,7 @@
 
   > a2enmod proxy proxy_http proxy_ajp rewrite deflate headers proxy_balancer proxy_connect proxy_wstunnel remoteip
 
-  > systemctl reload apache2 
+  > systemctl restart apache2 
 
   > apt install -y certbot python-certbot-apache
 
