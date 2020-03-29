@@ -1,6 +1,10 @@
 ## Contenitore lxc con base debian 10 privilegiato
  prima di avviarlo in option attivare nesting
 
+rm /etc/nginx/sites-enabled/default
+apt install -y certbot python-certbot-nginx
+reboot
+certbot certonly --nginx #(avrete le vostre chiavi fullchain e privkey per accedere in https)
   > portforwarding porte 80 e 443 verso vostro CT Apache
   
   > apt update -y && apt upgrade -y && reboot
@@ -14,6 +18,8 @@
   > systemctl restart apache2 
 
   > apt install -y certbot python-certbot-apache
+
+  > certbot certonly --apache #(avrete le vostre chiavi fullchain e privkey per accedere in https)
 
   > nano /etc/apache2/sites-available/proxmox.conf
 
