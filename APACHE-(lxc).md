@@ -31,4 +31,6 @@
 
   > systemctl reload apache2 
 
-  > lanciare 'certbot' nel terminale
+## Per creare ulteriori certificati
+
+  > certbot certonly --apache -d #<nome dominio> 
