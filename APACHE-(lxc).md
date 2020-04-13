@@ -15,7 +15,7 @@
 
   > apt install -y certbot python-certbot-apache
 
-#certbot certonly --apache #(avrete le vostre chiavi fullchain e privkey per accedere in https)
+certbot certonly --apache #(avrete le vostre chiavi fullchain e privkey per accedere in https)
 
   > a2dissite 000-default.conf
 
