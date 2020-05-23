@@ -16,15 +16,21 @@
 
   > https://mirror1.malwaredomains.com/files/justdomains
 
-  > https://zeustracker.abuse.ch/blocklist.php?download=domainblocklist
+  > https://urlhaus.abuse.ch/downloads/hostfile/
 
-  > https://www.squidblacklist.org/downloads/dg-ads.acl
+  > https://infosec.cert-pa.it/analyze/listdomains.txt
 
-  > https://www.squidblacklist.org/downloads/dg-malicious.acl
+  > https://infosharing.cybersaiyan.it/feeds/CS-PIHOLE
+  
+  > https://mirror1.malwaredomains.com/files/justdomains
+
+  > https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt
+
+  > https://v.firebog.net/hosts/AdguardDNS.txt
+
+  > https://filtri-dns.ga/filtri.txt
 
   > https://phishing.army/download/phishing_army_blocklist_extended.txt
-
-  > https://raw.githubusercontent.com/lightswitch05/hosts/master/ads-and-tracking.txt
 
   > https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt
 
