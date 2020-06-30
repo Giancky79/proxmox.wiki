@@ -30,7 +30,16 @@ selezionare tutte le sotto partizioni se ci sono ed eliminatele andando sulla vo
 
 confermate con < write > ed in fine < quit >
 
-proseguite con 'partenza con un hdd formattato'
+## Aggiungere hdd senza formattarlo
+   
+  > nano /etc/pve/storage.cfg
+
+  > dir: dati
+        path /mnt/pve/dati
+        content iso,snippets,images,rootdir,vztmpl,backup
+        is_mountpoint 1
+        nodes pve
+
 
 # Bonus
 ## Cambiare password CT (lxc)
