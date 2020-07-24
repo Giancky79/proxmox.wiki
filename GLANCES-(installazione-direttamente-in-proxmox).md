@@ -1,3 +1,6 @@
+> curl -L https://bit.ly/glances | /bin/bash
+
+
 > nano /etc/systemd/system/glances.service
 
 
