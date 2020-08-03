@@ -9,24 +9,24 @@
 
 
    `[Unit]`
-   
+
    `Description=Glances`
-   
+
    `After=network.target`
 
 
-  `[Service]`
+   `[Service]`
 
-  `ExecStart=/usr/local/bin/glances -s`
+   `ExecStart=/usr/local/bin/glances -w`
 
-  `Restart=on-abort `
+   `Restart=on-abort`
 
-  `RemainAfterExit=yes`
+   `RemainAfterExit=yes`
 
 
-  `[Install]`
+   `[Install]`
 
-  `WantedBy=multi-user.target`
+   `WantedBy=multi-user.target`
 
 
 ***
