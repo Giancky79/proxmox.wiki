@@ -36,3 +36,5 @@
 
 > systemctl start glances.service
 
+> ip-glances:61208
+
