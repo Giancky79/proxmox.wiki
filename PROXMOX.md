@@ -10,6 +10,8 @@
 ## Remove startup message
   > sed -i.bak "s/data.status !== 'Active'/false/g" /usr/share/javascript/proxmox-widget-toolkit/proxmoxlib.js && systemctl restart pveproxy.service
 
+  > sed -i.bak 's/NotFound/Active/g' "/usr/share/perl5/PVE/API2/Subscription.pm" && systemctl restart pveproxy.service
+
 # Aggiungere e formattare disco con proxmox
 
 ## Partenza con un hdd formattato ext4
