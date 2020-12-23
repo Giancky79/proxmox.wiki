@@ -15,3 +15,5 @@ mysql> SELECT host, user FROM mysql.user;
 mysql> SELECT User FROM mysql.user;
 
 mysql> DROP DATABASE nome_database
+
+SET PASSWORD FOR 'techonthenet'@'localhost' = PASSWORD('newpassword');
