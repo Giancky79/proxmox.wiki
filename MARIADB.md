@@ -1,6 +1,4 @@
-mysql -u root -p #per creare password accesso
-
-mysql -u root #per accedere volte successive
+mysql -u root -p 
 
 MariaDB> create database nome_database;
 
