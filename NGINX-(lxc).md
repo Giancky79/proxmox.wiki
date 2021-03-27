@@ -34,7 +34,12 @@
 
   > systemctl restart nginx
 
-###Per il rinnovo automatico inserire questa stringa
- #certbot renew --dry-run
+### Il rinnovo è automatico, per controllare se è stato creato il relativo cron
 
-### provate a collegarvi con dominio-scelto, se correttamente configurato benvenuti in proxmox
+ > systemctl list-timers
+
+### Per testare che il rinnovo vada a buon fine
+ 
+ > certbot renew --dry-run
+
+### Provate a collegarvi con dominio-scelto, se correttamente configurato benvenuti in proxmox
