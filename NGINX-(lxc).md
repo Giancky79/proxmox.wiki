@@ -34,8 +34,7 @@
 
   > systemctl restart nginx
 
-### Per il rinnovo automatico inserire questa stringa
- 
-  > certbot renew --dry-run
+###Per il rinnovo automatico inserire questa stringa
+ #certbot renew --dry-run
 
 ### provate a collegarvi con dominio-scelto, se correttamente configurato benvenuti in proxmox
