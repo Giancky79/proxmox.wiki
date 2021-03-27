@@ -24,7 +24,7 @@
 
   > copiare codice [Proxmox](https://github.com/Giancky79/proxmox/blob/master/proxmox_nginx.conf) 
 
-### Indicazioni per un indirizzo con più destinazioni (non usare per ora)
+### Indicazioni per un indirizzo con più destinazioni (ricordarsi di attivare i percorsi certificati solo dopo averli creati e salvato il file)
   
   > nano /etc/nginx/conf.d/diverse_destinazioni.conf
 
