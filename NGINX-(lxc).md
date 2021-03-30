@@ -55,7 +55,7 @@ Configurazione tipo per Home Assistant:
 
 *       nano /etc/nginx/conf.d/hass_core.conf
 
-[esempio](https://github.com/Giancky79/proxmox/blob/master/multi_sites.conf)
+[esempio](https://github.com/Giancky79/proxmox/blob/master/hass_nginx.conf)
 
 ***
 
@@ -68,7 +68,7 @@ Configurazione tipo Home Assistant Core:
 
 *       nano /etc/nginx/conf.d/hass_core.conf
 
-[esempio](https://github.com/Giancky79/proxmox/blob/master/multi_sites.conf)
+[esempio](https://github.com/Giancky79/proxmox/blob/master/hass_core_nginx.conf)
 
 ***
 
