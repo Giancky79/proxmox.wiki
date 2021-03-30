@@ -25,12 +25,10 @@ Configurazione tipo:
 
 *      nano ~/.config/code-server/config.yaml
 
-***
-
->       bind-addr: 10.0.1.45:8080  
->       auth: password
->       password: ****
->       cert: false
+>        bind-addr: ip:8080  
+>        auth: password
+>        password: #mettere password
+>        cert: false
 
 
  
