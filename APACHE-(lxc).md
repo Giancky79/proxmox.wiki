@@ -26,7 +26,13 @@ Comandi da lanciare
 
 ***
 
-Configurazione tipo con Proxmox:
+Per creare ulteriori certificati:
+
+*     certbot certonly --apache -d #<nome dominio> 
+
+***
+
+Configurazione tipo per Proxmox:
 
 *     nano /etc/apache2/sites-available/proxmox.conf
 
@@ -40,6 +46,18 @@ Configurazione tipo con Proxmox:
 1.      a2ensite proxmox.conf
 1.      systemctl reload apache2 
 
-## Per creare ulteriori certificati
+***
 
-  > certbot certonly --apache -d #<nome dominio> 
+Configurazione tipo per Home Assistant:
+
+*     nano /etc/apache2/sites-available/hass.conf
+
+***
+
+[esempio](https://github.com/Giancky79/proxmox/blob/master/hass_apache.conf) con A+ (da testare con [SSLLABS](https://www.ssllabs.com/ssltest/))
+
+***
+
+1.      apachectl -t
+1.      a2ensite hass.conf
+1.      systemctl reload apache2
