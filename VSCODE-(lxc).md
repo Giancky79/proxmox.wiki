@@ -2,8 +2,9 @@
 
 Info contenitore:
 
-1.      debian 10 
-1.      non privilegiato
+*      debian 10 
+*      non privilegiato
+
 1.      nessuna features
 
 ***
