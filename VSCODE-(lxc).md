@@ -1,11 +1,15 @@
 [Vscode](https://github.com/cdr/code-server)
 
-Info contenitore:
+Info:
 
 *      debian 10 
 *      non privilegiato
 
-1.      nessuna features
+***
+
+Features da attivare:
+
+*      nessuna features
 
 ***
 
@@ -19,7 +23,7 @@ Comandi da lanciare:
 
 Configurazione tipo:
 
-1.      nano ~/.config/code-server/config.yaml
+*      nano ~/.config/code-server/config.yaml
 
 ***
 
