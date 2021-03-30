@@ -1,10 +1,22 @@
-## Contenitore lxc con base debian 10 - non privilegiato (unprivileged) 
+Info:
 
-  > apt update -y && apt upgrade -y && reboot
+*      debian 10 
+*      non privilegiato 
 
-  > apt install -y curl
+***
 
-  > curl -sSL https://install.pi-hole.net | bash
+Features da attivare:
+
+*      nessuno
+
+***
+
+Comandi da lanciare:
+
+1.     apt update -y && apt upgrade -y && reboot
+1.     apt install -y curl
+1.     curl -sSL https://install.pi-hole.net | bash
+
 
 ## Questa stringa per cambiare password d'accesso
 
