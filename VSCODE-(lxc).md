@@ -8,20 +8,24 @@ Info contenitore:
 
 ***
 
-## comandi da lanciare:
-
+Comandi da lanciare:
 
 1.      apt update -y && apt upgrade -y && reboot
 1.      apt install curl 
 1.      curl -fsSL https://code-server.dev/install.sh | sh
+
+***
+
+Configurazione:
+
 1.      nano ~/.config/code-server/config.yaml
 
+***
 
-
->     bind-addr: 10.0.1.45:8080  
->     auth: password
->     password: ****
->     cert: false
+>       bind-addr: 10.0.1.45:8080  
+>       auth: password
+>       password: ****
+>       cert: false
 
 
  
