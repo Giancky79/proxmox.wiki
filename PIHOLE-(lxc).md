@@ -33,17 +33,25 @@ Per aggiornare pihole da terminale:
 
 Liste per pihole:
 
-1.     https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts
-1.     https://mirror1.malwaredomains.com/files/justdomains
-1.     https://urlhaus.abuse.ch/downloads/hostfile/
-1.     https://infosec.cert-pa.it/analyze/listdomains.txt
-1.     https://infosharing.cybersaiyan.it/feeds/CS-PIHOLE
-1.     https://mirror1.malwaredomains.com/files/justdomains
-1.     https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt
+ADS and Privacy
+1.     https://adaway.org/hosts.txt
 1.     https://v.firebog.net/hosts/AdguardDNS.txt
 1.     https://filtri-dns.ga/filtri.txt
+
+ADS and Privacy more aggressive (they can block regular traffic)
+1.     https://v.firebog.net/hosts/Easylist.txt
+1.     https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt
+
+Malware
+1.     https://urlhaus.abuse.ch/downloads/rpz/ or https://urlhaus.abuse.ch/downloads/hostfile/
+1.     https://infosec.cert-pa.it/analyze/listdomains.txt
+1.     https://infosharing.cybersaiyan.it/feeds/CS-PIHOLE
+
+Phishing
 1.     https://phishing.army/download/phishing_army_blocklist_extended.txt
-1.     https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt
+
+Cryptojacking
+1.     https://zerodot1.gitlab.io/CoinBlockerLists/hosts_browser
 
 ***
 
