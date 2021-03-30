@@ -23,12 +23,13 @@ Comandi da lanciare:
 
 Configurazione tipo:
 
-*      nano ~/.config/code-server/config.yaml
+*       nano ~/.config/code-server/config.yaml
 
 >        bind-addr: ip:8080  
 >        auth: password
 >        password: #mettere password
 >        cert: false
 
+Per avviare automaticamente
 
- 
+*       systemctl enable --now code-server@$USER
