@@ -27,30 +27,62 @@ Comandi da lanciare:
 1.     apt install -y certbot python-certbot-nginx
 1.     reboot
 1.     certbot certonly --nginx #(avrete le vostre chiavi fullchain e privkey per accedere in https)
-1.     systemctl status nginx #(se segna active in verde proseguite, altrimenti avete sbagliato)
 
-### Indicazioni per proxmox
+***
 
-  > nano /etc/nginx/conf.d/proxmox.conf
+Per creare ulteriori certificati:
 
-  > copiare codice [Proxmox](https://github.com/Giancky79/proxmox/blob/master/proxmox_nginx.conf) 
+*     certbot certonly --apache -d #<nome dominio> 
 
-### Indicazioni per un indirizzo con più destinazioni (ricordarsi di attivare i percorsi certificati solo dopo averli creati e salvato il file)
-  
-  > nano /etc/nginx/conf.d/diverse_destinazioni.conf
+***
 
-  > copiare codice [Un indirizzo per più destinazioni](https://github.com/Giancky79/proxmox/blob/master/multi_sites.conf)
+Configurazione tipo per Proxmox:
 
-  > nginx -t (se "ok", potete proseguire)
+*     nano /etc/nginx/conf.d/proxmox.conf
 
-  > systemctl restart nginx
+***
 
-### Il rinnovo è automatico, per controllare se è stato creato il relativo cron
+[esempio](https://github.com/Giancky79/proxmox/blob/master/proxmox_nginx.conf) con A+ (da testare con [SSLLABS](https://www.ssllabs.com/ssltest/))
 
- > systemctl list-timers
+***
 
-### Per testare che il rinnovo vada a buon fine
+1.      nginx -t (se "ok", potete proseguire)
+1.      systemctl restart nginx       
+
+***
+
+Configurazione tipo per Home Assistant:
+
+*       nano /etc/nginx/conf.d/hass_core.conf
+
+[esempio](https://github.com/Giancky79/proxmox/blob/master/multi_sites.conf)
+
+***
+
+1.      nginx -t (se "ok", potete proseguire)
+1.      systemctl restart nginx
+
+***
+
+Configurazione tipo Home Assistant Core:
+
+*       nano /etc/nginx/conf.d/hass_core.conf
+
+[esempio](https://github.com/Giancky79/proxmox/blob/master/multi_sites.conf)
+
+***
+
+1.      nginx -t (se "ok", potete proseguire)
+1.      systemctl restart nginx
+
+***
+
+Il rinnovo è automatico, per controllare se è stato creato il relativo cron:
+
+*      systemctl list-timers
+
+***
+
+Per testare se il rinnovo andrà a buon fine:
  
- > certbot renew --dry-run
-
-### Provate a collegarvi con dominio-scelto, se correttamente configurato benvenuti in proxmox
+*     certbot renew --dry-run
