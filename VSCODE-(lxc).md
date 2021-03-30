@@ -16,7 +16,7 @@ Comandi da lanciare:
 
 ***
 
-Configurazione:
+Configurazione tipo:
 
 1.      nano ~/.config/code-server/config.yaml
 
