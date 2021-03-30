@@ -1,4 +1,7 @@
-LXC con Debian 10
+Info:
+
+*     Debian 10
+*     Non privilegiato
 
 Passaggio fondamentale per riconoscere la chiavetta cc25xx dentro il contenitore
 
@@ -6,7 +9,6 @@ Passaggio fondamentale per riconoscere la chiavetta cc25xx dentro il contenitore
 
 > inserire
 
-creazione del contenitore lxc non privilegiato
 
 
 [Unit]
