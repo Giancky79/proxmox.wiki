@@ -1,27 +1,33 @@
 Info:
 
-*      Debian 10
-*      Privilegiato
+*     Debian 10
+*     Privilegiato
 
-## Contenitore lxc con base debian 10 privilegiato
+***
 
-  > portforwarding porte 80 e 443 verso vostro CT Nginx
+Porte da aprire sul modem verso nginx: 
+
+*      80
+*     443
+
+***
+
+Features da attivare:
+
+*     Nessuno
+
+***
+
+Comandi da lanciare:
   
-  > apt update -y && apt upgrade -y && reboot
-
-  > dpkg-reconfigure tzdata #(selezionare continente e città)
-
-  > apt install -y nginx
-
-  > rm /etc/nginx/sites-enabled/default
-
-  > apt install -y certbot python-certbot-nginx
-
-  > reboot
-
-  > certbot certonly --nginx #(avrete le vostre chiavi fullchain e privkey per accedere in https)
-
-  > systemctl status nginx #(se segna active in verde proseguite, altrimenti avete sbagliato)
+1.     apt update -y && apt upgrade -y && reboot
+1.     dpkg-reconfigure tzdata #(selezionare continente e città)
+1.     apt install -y nginx
+1.     rm /etc/nginx/sites-enabled/default
+1.     apt install -y certbot python-certbot-nginx
+1.     reboot
+1.     certbot certonly --nginx #(avrete le vostre chiavi fullchain e privkey per accedere in https)
+1.     systemctl status nginx #(se segna active in verde proseguite, altrimenti avete sbagliato)
 
 ### Indicazioni per proxmox
 
