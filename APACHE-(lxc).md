@@ -5,6 +5,13 @@ Info:
 
 ***
 
+Porte da aprire sul modem verso apache:     
+
+*      80
+*     443
+
+***
+
 Features da attivare:
 
 *     Nesting
@@ -13,7 +20,6 @@ Features da attivare:
 
 Comandi da lanciare
 
-1.     portforwarding porte 80 e 443 verso vostro CT Apache
 1.     apt update -y && apt upgrade -y && reboot
 1.     dpkg-reconfigure tzdata #(selezionare continente e città)
 1.     apt install -y apache2
