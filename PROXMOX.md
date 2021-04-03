@@ -1,55 +1,64 @@
 ## Disable Commercial Repo
-  > sed -i "s/^deb/\#deb/" /etc/apt/sources.list.d/pve-enterprise.list
+
+*      sed -i "s/^deb/\#deb/" /etc/apt/sources.list.d/pve-enterprise.list
 
 ## Add PVE Community Repo 5.X
-  > echo "deb http://download.proxmox.com/debian/pve stretch pve-no-subscription" > /etc/apt/sources.list.d/pve-no-enterprise.list
+
+*      echo "deb http://download.proxmox.com/debian/pve stretch pve-no-subscription" > /etc/apt/sources.list.d/pve-no-enterprise.list
 
 ## Add PVE Community Repo 6.X
-  > echo "deb http://download.proxmox.com/debian/pve buster pve-no-subscription" > /etc/apt/sources.list.d/pve-no-enterprise.list
 
-## Remove startup message
-  > sed -i.bak "s/data.status !== 'Active'/false/g" /usr/share/javascript/proxmox-widget-toolkit/proxmoxlib.js && systemctl restart pveproxy.service
+*      echo "deb http://download.proxmox.com/debian/pve buster pve-no-subscription" > /etc/apt/sources.list.d/pve-no-enterprise.list
 
-  > sed -i.bak 's/NotFound/Active/g' "/usr/share/perl5/PVE/API2/Subscription.pm" && systemctl restart pveproxy.service
+## Remove startup message subscription
 
-# Aggiungere e formattare disco con proxmox
+*      sed -i.bak "s/data.status !== 'Active'/false/g" /usr/share/javascript/proxmox-widget-toolkit/proxmoxlib.js && systemctl restart pveproxy.service
 
-## Partenza con un hdd formattato ext4
+*      sed -i.bak 's/NotFound/Active/g' "/usr/share/perl5/PVE/API2/Subscription.pm" && systemctl restart pveproxy.service
 
-Da Proxmox, sotto disks, selezionate l'hdd ed in fine selezionate 'Initialize Disk with GPT'
+## Aggiungere dischi in proxmox
 
-selezionare la tipologia da creare (LVM, LVM-Thin, Directory, ZFS)
+### Partenza con un hdd formattato ext4
 
-## Partenza con un hdd da formattare
+*      Da Proxmox, sotto disks, selezionate l'hdd ed in fine selezionate 'Initialize Disk with GPT'
 
-Da proxmox, sotto disk cercare l'hdd da formattare
+*      Selezionare la tipologia da creare (LVM, LVM-Thin, Directory, ZFS)
 
-Da terminale, digitare:
+### Partenza con un hdd da formattare
 
-cfdisk /dev/sdx   (inserire la lettera corrispondente al posto della x)
+*      Da proxmox, sotto disk cercare l'hdd da formattare
 
-selezionare tutte le sotto partizioni se ci sono ed eliminatele andando sulla voce < delete > uno per uno
+*      Da shell Proxmox, digitare:
 
-confermate con < write > ed in fine < quit >
+1.      cfdisk /dev/sdx   (inserire la lettera corrispondente al posto della x)
 
-## Aggiungere hdd senza formattarlo
+1.      Selezionare tutte le sotto partizioni se ci sono ed eliminatele andando sulla voce < delete > uno per uno
+
+1.      Confermate con < write > 
+
+1.      Per uscire < quit >
+
+### Aggiungere hdd che era già inserito in Proxmox
+
+*      Da shell Proxmox, digitare:
    
-  > nano /etc/pve/storage.cfg
+1.      nano /etc/pve/storage.cfg
 
-  > dir: dati
-        path /mnt/pve/dati
-        content iso,snippets,images,rootdir,vztmpl,backup
+***
+
+      dir: dati <-- nome hdd
+        path /mnt/pve/dati  <-- percorso hdd
+        content iso,snippets,images,rootdir,vztmpl,backup  <-- eventuale contenuto hdd
         is_mountpoint 1
-        nodes pve
+        nodes pve  <-- nome del vostro nodo se diverso pve
+***
 
-
-# Bonus
 ## Cambiare password CT (lxc)
   
-### avviare ct e da shell proxmox
+*      Da shell Proxmox, digitare:
   
-  > pct enter (numero container)
+1.      pct enter (numero container)
 
-  > passwd root
+1.      passwd root
 
-### mettere psw nuova
+1.      inserire password nuova
