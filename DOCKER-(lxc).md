@@ -4,9 +4,13 @@ Info:
 
 *     Non Privilegiato
 
+***
+
 Features da attivare:
 
 *     Nesting
+
+***
 
 Comandi da lanciare:
 
@@ -24,7 +28,7 @@ Comandi da lanciare:
 
 1.     apt install docker-ce docker-ce-cli containerd.io
 
-
+***
 
   > apt install docker-compose
 
