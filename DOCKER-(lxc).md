@@ -30,6 +30,11 @@ Comandi da lanciare:
 
 ***
 
+Immagine di prova:
+
+*      docker run hello-world
+
+***
   > apt install docker-compose
 
 
