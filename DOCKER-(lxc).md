@@ -1,10 +1,35 @@
-## Sarà la base per docker (lxc con base debian 10), clonatelo per avere la base già pronta
+Info:
 
-### Bisogna flaggare in Features (tenere attivo unprivileged, altrimenti non potrà essere attivato):
+*     Debian 10
 
-  > keyctl
+*     Non Privilegiato
 
-  > nesting
+Features da attivare:
+
+*     Nesting
+
+Comandi da lanciare:
+
+1.     apt update -y && apt upgrade -y && reboot
+
+1.     dpkg-reconfigure tzdata
+ 
+1.     apt install -y apt-transport-https ca-certificates curl gnupg2 lsb-release
+  
+1.     curl -fsSL https://download.docker.com/linux/debian/gpg | gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+
+1.     echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | tee /etc/apt/sources.list.d/docker.list > /dev/null 
+
+1.     apt update
+
+1.     apt install docker-ce docker-ce-cli containerd.io
+
+
+
+  > apt install docker-compose
+
+
+
 
 ### N.B. con proxmox 5.x (per la 6 non c'è bisogno), per avviare docker in lxc, bisogna aggiungere una stringa attraverso la shell di proxmox [fonte](https://forum.proxmox.com/threads/docker-in-lxc-problem-after-pve-kernel-update.56948):
 
@@ -31,22 +56,3 @@
 
 #lxc.apparmor.profile: unconfined
 
-### Avviate e una volta dentro da console lanciate:
-
-  > apt update -y && apt upgrade -y && reboot
-
-  > dpkg-reconfigure tzdata
- 
-  > apt install -y apt-transport-https ca-certificates curl gnupg2 lsb-release
-  
-  > curl -fsSL https://download.docker.com/linux/debian/gpg | gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
-
-  > curl -fsSL https://download.docker.com/linux/debian/gpg | apt-key add -
-
-  >  echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | tee /etc/apt/sources.list.d/docker.list > /dev/null 
-
-  > apt update
-
-  > apt install docker-ce docker-ce-cli containerd.io
-
-  > apt install docker-compose
