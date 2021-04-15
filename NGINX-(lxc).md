@@ -32,7 +32,7 @@ Comandi da lanciare:
 
 Per creare ulteriori certificati:
 
-*     certbot certonly --apache -d #<nome dominio> 
+*     certbot certonly --nginx -d #<nome dominio> 
 
 ***
 
