@@ -24,8 +24,7 @@ Comandi da lanciare:
 1.     dpkg-reconfigure tzdata #(selezionare continente e città)
 1.     apt install -y nginx
 1.     rm /etc/nginx/sites-enabled/default
-1.     apt install -y certbot python-certbot-nginx
-1.     reboot
+1.     apt install -y certbot python-certbot-nginx && reboot
 1.     certbot certonly --nginx #(avrete le vostre chiavi fullchain e privkey per accedere in https)
 
 ***
