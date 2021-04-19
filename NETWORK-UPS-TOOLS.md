@@ -1,41 +1,47 @@
-NETWORK UPS TOOLS
+Info:
+
+*     installazione diretta
 
 ***
 
-Esempio Eaton
+apt install nut
 
-/etc/nut/nut.conf
+***
+
+nano /etc/nut/nut.conf
 MODE=netserver
 
 ***
 
-/etc/nut/ups.conf
+nano /etc/nut/ups.conf
 [eaton]
-driver = usbhid-ups
-port = auto
-desc = "Eaton 5E"
+      driver = usbhid-ups
+      port = auto
+      desc = "Eaton 5E"
 
 ***
 
-/etc/nut/upsd.conf
-LISTEN IP-PROXMOX PORT
+nano /etc/nut/upsd.conf
+  LISTEN 127.0.0.1 3493
+  LISTEN ::1 3493
+  LISTEN IP-PROXMOX 3493
 
 ***
 
-/etc/nut/upsd.users,
+nano /etc/nut/upsd.users
 [admin]
-           password = mypass
-           actions = SET
-           instcmds = ALL
+      password = mypass
+      actions = SET
+      instcmds = ALL
 
-[slave]
-         password = "test1234"
-         upsmon slave
+[slave]<--- nome user
+      password = "test1234"
+      upsmon slave
 
 ***
 
-/etc/nut/upsmon.conf
-MONITOR eaton@localhost 1 slave pass slave
+nano /etc/nut/upsmon.conf
+MONITOR eaton@localhost 1 <nome user> <password> slave
 
 SHUTDOWNCMD "/sbin/shutdown -h now"
 
@@ -43,6 +49,10 @@ SHUTDOWNCMD "/sbin/shutdown -h now"
 
 /etc/init.d/nut-server restart
 service nut-server restart
+
+***
+
+upsdrvctl start
 
 ***
 
@@ -57,8 +67,6 @@ upsd -c reload
 
 upscmd eaton beeper.disable
 (password admin)
-
-upscmd eaton beeper.status
 
 ***
 
