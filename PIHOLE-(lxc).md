@@ -19,13 +19,13 @@ Comandi da lanciare:
 
 ***
 
-Una volta configurato pihole potete resettare password per accedere da http://ip/admin da terminale:
+Non serve ricordare la password fornita alla fine dell'installazione, da terminale:
 
 *      pihole -a -p
 
 ***
 
-Per aggiornare pihole da terminale:
+Per aggiornare da terminale:
 
 *      pihole -up
 
