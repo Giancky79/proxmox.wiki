@@ -24,11 +24,11 @@
 
 *      Selezionare la tipologia da creare (LVM, LVM-Thin, Directory, ZFS)
 
-### Partenza con un hdd da formattare
+## Partenza con un hdd da formattare
 
-# Da proxmox, sotto disk cercare l'hdd da formattare
+### Da proxmox, sotto disk cercare l'hdd da formattare
 
-# Da shell Proxmox, digitare:
+### Da shell Proxmox, digitare:
 
 1.      cfdisk /dev/sdx   (inserire la lettera corrispondente al posto della x)
 
@@ -38,9 +38,9 @@
 
 1.      Per uscire < quit >
 
-### Aggiungere hdd che era già inserito in Proxmox
+## Aggiungere hdd che era già inserito in Proxmox
 
-*      Da shell Proxmox, digitare:
+### Da shell Proxmox, digitare:
    
 1.      nano /etc/pve/storage.cfg
 
