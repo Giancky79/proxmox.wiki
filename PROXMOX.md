@@ -26,9 +26,9 @@
 
 ### Partenza con un hdd da formattare
 
-*      Da proxmox, sotto disk cercare l'hdd da formattare
+# Da proxmox, sotto disk cercare l'hdd da formattare
 
-*      Da shell Proxmox, digitare:
+# Da shell Proxmox, digitare:
 
 1.      cfdisk /dev/sdx   (inserire la lettera corrispondente al posto della x)
 
