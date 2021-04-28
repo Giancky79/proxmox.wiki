@@ -31,12 +31,17 @@ verificare permessi se cambiati:
 
 Comandi da lanciare:
 
-apt update - y && apt upgrade -y && reboot
+1.      apt update - y && apt upgrade -y && reboot
 
-apt install openvpn git
+1.      apt install openvpn
 
-wget https://git.io/vpn -O openvpn-install.sh && bash openvpn-install.sh
+1.      wget https://git.io/vpn -O openvpn-install.sh && bash openvpn-install.sh
 
 ***
 
 configurazione
+
+***
+
+cd /root
+
