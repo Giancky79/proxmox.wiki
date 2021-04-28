@@ -35,10 +35,8 @@ apt update - y && apt upgrade -y && reboot
 
 apt install openvpn git
 
-git clone https://github.com/Nyr/openvpn-install
+wget https://git.io/vpn -O openvpn-install.sh && bash openvpn-install.sh
 
-cd openvpn-install
-
-bash openvpn-install.sh
+***
 
 configurazione
