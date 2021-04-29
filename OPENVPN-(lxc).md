@@ -22,7 +22,7 @@ Configurazione da aggiungere in fondo ad lxc da shell:
 
 ***
 
-*      chown 100000:100000 /dev/net/tun
+#chown 100000:100000 /dev/net/tun
 
 verificare permessi se cambiati:
 
