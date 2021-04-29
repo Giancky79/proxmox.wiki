@@ -35,7 +35,7 @@ Comandi da lanciare:
 configurazione
 
 ***
-
+pct pull <id lxc> percorso percorso
 cd /etc/openvpn/server/easy-rsa
 
 cd /root
