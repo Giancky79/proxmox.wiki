@@ -36,6 +36,8 @@ configurazione
 
 ***
 
+cd /etc/openvpn/server/easy-rsa
+
 cd /root
 
 #chown 100000:100000 /dev/net/tun
