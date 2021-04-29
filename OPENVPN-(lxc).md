@@ -22,13 +22,6 @@ Configurazione da aggiungere in fondo ad lxc da shell:
 
 ***
 
-#chown 100000:100000 /dev/net/tun
-
-verificare permessi se cambiati:
-
-*      ls -l /dev/net/tun
-
-
 Comandi da lanciare:
 
 1.      apt update - y && apt upgrade -y && reboot
@@ -45,3 +38,8 @@ configurazione
 
 cd /root
 
+#chown 100000:100000 /dev/net/tun
+
+verificare permessi se cambiati:
+
+#ls -l /dev/net/tun
