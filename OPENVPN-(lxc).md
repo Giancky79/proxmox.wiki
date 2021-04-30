@@ -36,6 +36,9 @@ configurazione
 
 ***
 pct pull <id lxc> percorso percorso
+
+scp root@ip-proxmox:/percorso/file /percorso/file 
+
 cd /etc/openvpn/server/easy-rsa
 
 cd /root
