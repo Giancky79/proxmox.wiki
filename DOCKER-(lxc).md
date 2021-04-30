@@ -14,6 +14,8 @@ Features da attivare:
 
 Comandi da lanciare:
 
+modalità manuale:
+
 1.     apt update -y && apt upgrade -y && reboot
 
 1.     dpkg-reconfigure tzdata
@@ -28,6 +30,12 @@ Comandi da lanciare:
 
 1.     apt install docker-ce docker-ce-cli containerd.io
 
+modalità automatica:
+
+1.     curl -fsSL https://get.docker.com -o get-docker.sh
+
+1.     sh get-docker.sh
+
 ***
 
 Immagine di prova:
@@ -35,10 +43,16 @@ Immagine di prova:
 *      docker run hello-world
 
 ***
+
+
   > apt install docker-compose
 
 
+nano /etc/ssh/sshd_config
 
+PermitRootLogin yes
+
+systemctl restart ssh
 
 ### N.B. con proxmox 5.x (per la 6 non c'è bisogno), per avviare docker in lxc, bisogna aggiungere una stringa attraverso la shell di proxmox [fonte](https://forum.proxmox.com/threads/docker-in-lxc-problem-after-pve-kernel-update.56948):
 
