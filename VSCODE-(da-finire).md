@@ -1,19 +1,17 @@
-[Vscode](https://github.com/cdr/code-server)
+Info lxc:
 
-Info:
-
-*      debian 10 
-*      non privilegiato
+*      Debian 10 
+*      Non privilegiato
 
 ***
 
 Features da attivare:
 
-*      nessuna features
+*      Nessuna
 
 ***
 
-Comandi da lanciare:
+Comandi per installazione:
 
 1.      apt update -y && apt upgrade -y && reboot
 1.      apt install curl 
@@ -33,3 +31,6 @@ Configurazione tipo:
 Per avviare automaticamente
 
 *       systemctl enable --now code-server@$USER
+
+
+[Vscode](https://github.com/cdr/code-server)
