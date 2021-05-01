@@ -153,9 +153,9 @@ cd /opt/zigbee2mqtt
 cp -R data data-backup
 
 # Update
-git checkout HEAD -- npm-shrinkwrap.json
-git pull
-npm ci
+*      git checkout HEAD -- npm-shrinkwrap.json
+*      git pull
+*      npm ci
 
 # Restore configuration
 cp -R data-backup/* data
@@ -163,3 +163,8 @@ rm -rf data-backup
 
 # Start Zigbee2MQTT
 sudo systemctl start zigbee2mqtt
+
+***
+Touchlink
+
+*      rm -rf node_modules && npm install
