@@ -1,4 +1,4 @@
-Info:
+Info lxc:
 
 *      Debian 10 
 *      Non privilegiato 
@@ -11,7 +11,7 @@ Features da attivare:
 
 ***
 
-Configurazione da aggiungere in fondo ad lxc da shell:
+Da shell proxmox aggiungere la seguente configurazione:
 
 *      nano /etc/pve/lxc/<id-lxc>.conf
 
@@ -22,7 +22,7 @@ Configurazione da aggiungere in fondo ad lxc da shell:
 
 ***
 
-Comandi da lanciare:
+Comandi per installazione:
 
 1.      apt update - y && apt upgrade -y && reboot
 
