@@ -1,4 +1,4 @@
-Info:
+Info lxc:
 
 *     Debian 10
 
@@ -12,7 +12,7 @@ Features da attivare:
 
 ***
 
-Comandi da lanciare:
+Comandi installazione:
 
 modalità manuale:
 
