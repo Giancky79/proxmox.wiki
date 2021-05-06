@@ -19,4 +19,29 @@ Comandi per installazione:
 
 ***
 
+`
+##
+# logging
+
+log_dest topic
+log_type error
+log_type warning
+log_type notice
+log_type information
+connection_messages true
+log_timestamp true
+
+##
+# settings
+allow_anonymous false
+password_file /etc/mosquitto/passwords
+
+##
+# ports 
+listener 1883
+protocol mqtt
+`
+***
+
 mosquitto_passwd -c passwords <nome utente>
+
