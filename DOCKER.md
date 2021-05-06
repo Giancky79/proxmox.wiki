@@ -47,6 +47,11 @@ Immagine di prova:
 
   > apt install docker-compose
 
+docker-compose pull
+
+docker-compose up -d --remove-orphans
+
+docker image prune
 
 nano /etc/ssh/sshd_config
 
