@@ -62,3 +62,7 @@
 1.      passwd root
 
 1.      inserire password nuova
+
+***
+
+apt install ifupdown2 -y
