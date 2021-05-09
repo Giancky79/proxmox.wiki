@@ -1,4 +1,4 @@
-Info:
+Info lxc:
 
 *     Debian 10
 *     Privilegiato
