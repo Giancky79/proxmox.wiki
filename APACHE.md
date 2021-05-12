@@ -18,7 +18,7 @@ Features da attivare:
 
 ***
 
-Comandi da lanciare
+Comandi installazione:
 
 1.     apt update -y && apt upgrade -y && reboot
 1.     dpkg-reconfigure tzdata #(selezionare continente e città)
