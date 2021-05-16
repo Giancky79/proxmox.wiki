@@ -24,7 +24,7 @@ Da shell proxmox aggiungere la seguente configurazione:
 
 Comandi per installazione:
 
-1.      apt update - y && apt upgrade -y && reboot
+1.      apt update -y && apt upgrade -y && reboot
 
 1.      apt install openvpn -y
 
