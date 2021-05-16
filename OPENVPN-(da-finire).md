@@ -26,8 +26,6 @@ Comandi per installazione:
 
 1.      apt update -y && apt upgrade -y && reboot
 
-1.      apt install openvpn -y
-
 1.      wget https://git.io/vpn -O openvpn-install.sh && bash openvpn-install.sh
 
 ***
