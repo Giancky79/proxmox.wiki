@@ -37,12 +37,16 @@ pct pull <id lxc> percorso percorso
 
 scp root@ip-proxmox:/percorso/file /percorso/file 
 
-cd /etc/openvpn/server/easy-rsa
+nano /etc/ssh/sshd_config
 
-cd /root
+PermitRootLogin yes
 
-#chown 100000:100000 /dev/net/tun
+systemctl restart ssh
 
-verificare permessi se cambiati:
+nano /etc/openvpn/server/server.conf
 
-#ls -l /dev/net/tun
+
+
+push "dhcp-option DNS 10.8.0.1"
+
+systemctl restart openvpn-server@server
