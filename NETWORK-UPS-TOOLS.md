@@ -47,8 +47,9 @@ SHUTDOWNCMD "/sbin/shutdown -h now"
 
 ***
 
-/etc/init.d/nut-server restart
-service nut-server restart
+>   /etc/init.d/nut-server restart
+
+>   service nut-server restart
 
 ***
 
