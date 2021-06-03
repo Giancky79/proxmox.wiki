@@ -1,15 +1,19 @@
 Info:
 
-*     installazione diretta
+*      installazione diretta
 
 ***
 
-apt install nut
+*      apt install nut
 
 ***
+## Configurazione:
 
-nano /etc/nut/nut.conf
-MODE=netserver
+*      nano /etc/nut/nut.conf
+
+***
+   
+    `MODE=netserver`
 
 ***
 
@@ -47,9 +51,7 @@ SHUTDOWNCMD "/sbin/shutdown -h now"
 
 ***
 
->   /etc/init.d/nut-server restart
-
->   service nut-server restart
+*      service nut-server restart
 
 ***
 
