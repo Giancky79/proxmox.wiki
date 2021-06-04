@@ -10,6 +10,8 @@ Features da attivare:
 
 *     Nesting
 
+*     Keyctl
+
 ***
 
 Comandi installazione:
