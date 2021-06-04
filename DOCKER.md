@@ -34,7 +34,7 @@ modalità manuale:
 
 modalità automatica:
 
-1.     apt install -y apt-transport-https ca-certificates curl gnupg2 lsb-release
+1.     apt install -y curl
 
 1.     curl -fsSL https://get.docker.com -o get-docker.sh
 
