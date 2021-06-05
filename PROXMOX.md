@@ -14,6 +14,10 @@
 
 *      sed -i.bak "s/data.status !== 'Active'/false/g" /usr/share/javascript/proxmox-widget-toolkit/proxmoxlib.js && sed -i.bak 's/NotFound/Active/g' "/usr/share/perl5/PVE/API2/Subscription.pm" && systemctl restart pveproxy.service
 
+###  N.B. per 1 minuto circa non potrete accedere alla shell di proxmox, attendere
+
+***
+
 ## Aggiungere dischi in proxmox
 
 ### Partenza con un hdd formattato ext4
