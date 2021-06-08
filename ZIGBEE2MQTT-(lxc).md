@@ -144,25 +144,31 @@ systemctl status zigbee2mqtt.service
 
 systemctl enable zigbee2mqtt.service
 
-UPDATE
+***
 
-sudo systemctl stop zigbee2mqtt
-cd /opt/zigbee2mqtt
+#  AGGIORNAMENTO
+
+1.      systemctl stop zigbee2mqtt
+1.      cd /opt/zigbee2mqtt
+1.      source /opt/zigbee2mqtt/bin/activate
 
 # Backup configuration
-cp -R data data-backup
+
+*      cp -R data data-backup
 
 # Update
-*      git checkout HEAD -- npm-shrinkwrap.json
-*      git pull
-*      npm ci
+
+
+1.      git checkout HEAD -- npm-shrinkwrap.json
+1.      git pull
+1.      npm ci
 
 # Restore configuration
-cp -R data-backup/* data
-rm -rf data-backup
 
-# Start Zigbee2MQTT
-sudo systemctl start zigbee2mqtt
+1.      cp -R data-backup/* data
+1.      rm -rf data-backup
+1.      systemctl start zigbee2mqtt
+
 
 ***
 Touchlink
