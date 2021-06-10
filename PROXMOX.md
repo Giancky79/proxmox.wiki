@@ -55,10 +55,34 @@
         nodes pve  <-- nome del vostro nodo se diverso pve
 ***
 
-systemctl status mnt-pve-dati.mount 
-systemctl enable mnt-pve-dati.mount 
-systemctl start mnt-pve-dati.mount 
+1.     systemctl status mnt-pve-dati.mount 
 
+1.     systemctl enable mnt-pve-dati.mount 
+
+1.     systemctl start mnt-pve-dati.mount 
+
+***
+
+Per rimuovere
+
+1.     systemctl status mnt-pve-dati.mount 
+
+1.     systemctl stop mnt-pve-dati.mount 
+
+1.     systemctl disable mnt-pve-dati.mount 
+
+1.      nano /etc/pve/storage.cfg
+
+cancellare la parte interessata
+
+***
+
+      dir: dati <-- nome hdd
+        path /mnt/pve/dati  <-- percorso hdd
+        content iso,snippets,images,rootdir,vztmpl,backup  <-- eventuale contenuto hdd
+        is_mountpoint 1
+        nodes pve  <-- nome del vostro nodo se diverso pve
+***
 ***
 
 ## Cambiare password CT (lxc)
