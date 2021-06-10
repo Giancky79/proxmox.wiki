@@ -61,6 +61,8 @@
 
 1.     systemctl start mnt-pve-dati.mount 
 
+1.     systemctl restart pveproxy.service
+
 ***
 
 Per rimuovere
@@ -83,6 +85,9 @@ cancellare la parte interessata
         is_mountpoint 1
         nodes pve  <-- nome del vostro nodo se diverso pve
 ***
+
+1.      systemctl restart pveproxy.service
+
 ***
 
 ## Cambiare password CT (lxc)
