@@ -55,6 +55,12 @@
         nodes pve  <-- nome del vostro nodo se diverso pve
 ***
 
+systemctl status mnt-pve-dati.mount 
+systemctl enable mnt-pve-dati.mount 
+systemctl start mnt-pve-dati.mount 
+
+***
+
 ## Cambiare password CT (lxc)
   
 *      Da shell Proxmox, digitare:
