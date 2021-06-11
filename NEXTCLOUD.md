@@ -47,17 +47,17 @@ Comandi per scaricare nextcloud:
 
 ***
 
-Alias /nextcloud "/var/www/nextcloud/"
+      Alias /nextcloud "/var/www/nextcloud/"
 
-<Directory /var/www/nextcloud/>
-  Require all granted
-  AllowOverride All
-  Options FollowSymLinks MultiViews
+      <Directory /var/www/nextcloud/>
+        Require all granted
+        AllowOverride All
+        Options FollowSymLinks MultiViews
 
-  <IfModule mod_dav.c>
-    Dav off
-  </IfModule>
-</Directory>
+        <IfModule mod_dav.c>
+          Dav off
+        </IfModule>
+      </Directory>
 
 ***
 
