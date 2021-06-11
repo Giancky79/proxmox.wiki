@@ -41,13 +41,28 @@ Comandi per scaricare nextcloud:
 1.      wget https://download.nextcloud.com/server/releases/latest.tar.bz2
 1.      tar -xjvf latest.tar.bz2
 1.      rm -f latest.tar.bz2
+1.      cp -r nextcloud /var/www/nextcloud
+1.      chown -R www-data:www-data /var/www/nextcloud
+1.      nano /etc/apache2/sites-available/nextcloud.conf
 
+***
 
+Alias /nextcloud "/var/www/nextcloud/"
 
-  > chown -R www-data:www-data /var/www/html/nextcloud
+<Directory /var/www/nextcloud/>
+  Require all granted
+  AllowOverride All
+  Options FollowSymLinks MultiViews
 
-  > chmod -R 755 /var/www/html/nextcloud
+  <IfModule mod_dav.c>
+    Dav off
+  </IfModule>
+</Directory>
 
+***
+
+1.      a2ensite nextcloud.conf
+1.      systemctl reload apache2
 
 ## collegarsi con http://ip-contenitore/nextcloud/
 N.B potrebbero passare parecchi minuti prima che si possa accedere, stessa cosa anche dopo aver creato utenza admin nella configurazione
