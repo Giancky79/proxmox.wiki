@@ -14,21 +14,17 @@ Features da attivare:
 Comandi installazione:
 
 1.      apt update -y && apt upgrade -y && reboot
-1.      apt install -y mariadb-server
-1.      apt install -y apache2 libapache2-mod-php php-xml php-cli php-cgi php-mysql php-mbstring php-gd php-curl php-zip
+1.      apt install -y mariadb-server apache2 libapache2-mod-php php-xml php-cli php-cgi php-mysql php-mbstring php-gd php-curl php-zip
 1.      mysql -u root -p 
 
 ***
 
-#password del contenitore se volete cambiare
+#password di root di lxc, se volete cambiare
 *       mysql_secure_installation
 
 ***
 
-
-
-
-### inserire i seguenti comandi, un rigo per volta
+Configurazione MariaDB:
 
 ***
 
@@ -40,9 +36,13 @@ Comandi installazione:
 
 ***
 
+Comandi per scaricare nextcloud:
+
 1.      wget https://download.nextcloud.com/server/releases/latest.tar.bz2
 1.      tar -xjvf latest.tar.bz2
 1.      rm -f latest.tar.bz2
+
+
 
   > chown -R www-data:www-data /var/www/html/nextcloud
 
