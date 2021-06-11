@@ -48,12 +48,26 @@
 
 ***
 
+Come directory:
+
       dir: dati <-- nome hdd
         path /mnt/pve/dati  <-- percorso hdd
         content iso,snippets,images,rootdir,vztmpl,backup  <-- eventuale contenuto hdd
         is_mountpoint 1
         nodes pve  <-- nome del vostro nodo se diverso pve
 ***
+
+Come lvm:
+
+      lvmthin: nextcloud  <-- nome dato
+              thinpool nextcloud  <-- nome dato
+              vgname nextcloud  <-- nome dato
+              content images,rootdir 
+              nodes pve   <-- nome del vostro nodo se diverso pve
+
+***
+
+1.     pvesm status
 
 1.     systemctl status mnt-pve-dati.mount 
 
