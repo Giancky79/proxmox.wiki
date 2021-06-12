@@ -61,6 +61,8 @@ Comandi per scaricare nextcloud:
      SetEnv HTTP_HOME /var/www/nextcloud
 
     </Directory>
+    ErrorLog ${APACHE_LOG_DIR}/nextcloud_error_log
+    CustomLog ${APACHE_LOG_DIR}/nextcloud_access_log common
 
 ***
 
