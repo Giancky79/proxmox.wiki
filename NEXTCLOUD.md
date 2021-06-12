@@ -41,7 +41,7 @@ Comandi per scaricare nextcloud:
 1.      wget https://download.nextcloud.com/server/releases/latest.tar.bz2
 1.      tar -xjvf latest.tar.bz2
 1.      rm -f latest.tar.bz2
-1.      cp -r nextcloud /var/www/nextcloud
+1.      cp -r -v nextcloud /var/www/nextcloud
 1.      chown -R www-data:www-data /var/www/nextcloud
 1.      nano /etc/apache2/sites-available/nextcloud.conf
 
