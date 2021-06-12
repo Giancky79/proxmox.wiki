@@ -67,6 +67,7 @@ Comandi per scaricare nextcloud:
 ***
 
 1.      a2ensite nextcloud.conf
+1.      a2dissite 000-default.conf
 1.      systemctl reload apache2
 
 ## collegarsi con http://ip-contenitore/nextcloud/
