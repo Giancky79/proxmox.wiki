@@ -69,6 +69,8 @@ Comandi per scaricare nextcloud:
 1.      a2ensite nextcloud.conf
 1.      a2dissite 000-default.conf
 1.      systemctl reload apache2
+1.      systemctl restart apache2
+1.      systemctl enable apache2 mariadb
 
 ## collegarsi con http://ip-contenitore/nextcloud/
 N.B potrebbero passare parecchi minuti prima che si possa accedere, stessa cosa anche dopo aver creato utenza admin nella configurazione
