@@ -19,7 +19,7 @@ Comandi installazione:
 
 ***
 
-#password di root di lxc, se volete cambiare
+# nessuna password, se volete renderlo più sicuro
 *       mysql_secure_installation
 
 ***
