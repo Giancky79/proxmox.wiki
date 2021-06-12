@@ -19,7 +19,7 @@ Comandi installazione:
 
 ***
 
-# nessuna password, se volete renderlo più sicuro
+Nessuna password, se volete renderlo più sicuro
 *       mysql_secure_installation
 
 ***
