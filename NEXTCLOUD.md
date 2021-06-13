@@ -39,10 +39,19 @@ Configurazione MariaDB:
 Comandi per scaricare nextcloud:
 
 1.      wget https://download.nextcloud.com/server/releases/latest.tar.bz2
-1.      tar -xjvf latest.tar.bz2
+1.      tar -xjvf latest.tar.bz2 -C /var/www/nextcloud
 1.      rm -f latest.tar.bz2
-1.      cp -r -v nextcloud /var/www/nextcloud
 1.      chown -R www-data:www-data /var/www/nextcloud
+1.      nano /etc/php/7.3/apache2/php.ini
+
+***
+        memory_limit = 512M
+        upload_max_filesize = 500M
+        post_max_size = 500M
+        max_execution_time = 300
+        date.timezone = Europe/Rome
+***
+
 1.      nano /etc/apache2/sites-available/nextcloud.conf
 
 ***
