@@ -14,7 +14,8 @@ Features da attivare:
 Comandi installazione:
 
 1.      apt update -y && apt upgrade -y && reboot
-1.      apt install -y mariadb-server apache2 libapache2-mod-php php-xml php-cli php-cgi php-mysql php-mbstring php-gd php-curl php-zip
+1.      apt install -y mariadb-server apache2 libapache2-mod-php php-xml php-cli php-cgi php-mysql php-mbstring php-gd php-curl php-zip php-intl php-bcmath php-gmp php-imagick
+1.      systemctl start mariadb && systemctl enable mariadb
 1.      mysql -u root -p 
 
 ***
@@ -42,6 +43,7 @@ Comandi per scaricare nextcloud:
 1.      tar -xjvf latest.tar.bz2 -C /var/www/nextcloud
 1.      rm -f latest.tar.bz2
 1.      chown -R www-data:www-data /var/www/nextcloud
+1.      chmod -R 755 /var/www/nextcloud/
 1.      nano /etc/php/7.3/apache2/php.ini
 
 ***
@@ -56,30 +58,36 @@ Comandi per scaricare nextcloud:
 
 ***
 
-    Alias /nextcloud "/var/www/nextcloud/"
+<VirtualHost *:80>
+     ServerAdmin admin@example.com
+     DocumentRoot /var/www/nextcloud/
+     ServerName nextcloud.example.com
 
-    <Directory /var/www/nextcloud/>
-      Options +FollowSymlinks
-      AllowOverride All
+     Alias /nextcloud "/var/www/nextcloud/"
 
-      <IfModule mod_dav.c>
-        Dav off
-      </IfModule>
+     <Directory /var/www/nextcloud/>
+        Options +FollowSymlinks
+        AllowOverride All
+        Require all granted
+          <IfModule mod_dav.c>
+            Dav off
+          </IfModule>
+        SetEnv HOME /var/www/nextcloud
+        SetEnv HTTP_HOME /var/www/nextcloud
+     </Directory>
 
-     SetEnv HOME /var/www/nextcloud
-     SetEnv HTTP_HOME /var/www/nextcloud
+     ErrorLog ${APACHE_LOG_DIR}/error.log
+     CustomLog ${APACHE_LOG_DIR}/access.log combined
 
-    </Directory>
-    ErrorLog ${APACHE_LOG_DIR}/nextcloud_error_log
-    CustomLog ${APACHE_LOG_DIR}/nextcloud_access_log common
+</VirtualHost>
 
 ***
 
-1.      a2ensite nextcloud.conf
+1.      a2ensite nextcloud.conf     
+1.      a2enmod rewrite headers env dir mime
 1.      a2dissite 000-default.conf
-1.      systemctl reload apache2
-1.      systemctl restart apache2
-1.      systemctl enable apache2 mariadb
+1.      systemctl reload apache2 && systemctl restart apache2
+1.      systemctl enable apache2
 
 ## collegarsi con http://ip-contenitore/nextcloud/
 N.B potrebbero passare parecchi minuti prima che si possa accedere, stessa cosa anche dopo aver creato utenza admin nella configurazione
