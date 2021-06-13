@@ -14,7 +14,7 @@ Features da attivare:
 Comandi installazione:
 
 1.      apt update -y && apt upgrade -y && reboot
-1.      apt install -y mariadb-server apache2 libapache2-mod-php php-xml php-cli php-cgi php-mysql php-mbstring php-gd php-curl php-zip php-intl php-bcmath php-gmp php-imagick
+1.      apt install -y mariadb-server apache2 libapache2-mod-php php-xml php-cli php-cgi php-mysql php-mbstring php-gd php-curl php-zip php-intl php-bcmath php-gmp php-apcu php-imagick imagemagick
 1.      systemctl start mariadb && systemctl enable mariadb
 1.      mysql -u root -p 
 
@@ -88,6 +88,18 @@ Comandi per scaricare nextcloud:
 1.      a2dissite 000-default.conf
 1.      systemctl reload apache2 && systemctl restart apache2
 1.      systemctl enable apache2
+
+Ottimizzazioni Nextcloud:
+
+
+1.      nano /var/www/nextcloud/config/config.php
+
+***
+
+       'default_phone_region' => 'IT', 
+       'memcache.local' => '\OC\Memcache\APCu', 
+
+***
 
 ## collegarsi con http://ip-contenitore/nextcloud/
 N.B potrebbero passare parecchi minuti prima che si possa accedere, stessa cosa anche dopo aver creato utenza admin nella configurazione
