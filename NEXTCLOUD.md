@@ -7,7 +7,7 @@ Info lxc:
 
 Features da attivare:
 
-*     Nessuna
+*     Nesting
 
 ***
 
