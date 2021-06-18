@@ -43,7 +43,6 @@ Comandi per scaricare nextcloud:
 1.      tar -xjvf latest.tar.bz2 -C /var/www
 1.      rm -f latest.tar.bz2
 1.      chown -R www-data:www-data /var/www/nextcloud
-1.      chmod -R 755 /var/www/nextcloud/
 1.      nano /etc/php/7.3/apache2/php.ini
 
 ***
@@ -58,7 +57,29 @@ Comandi per scaricare nextcloud:
 
 ***
 
-<VirtualHost *:80>
+  
+  <VirtualHost 127.0.0.1:8080>
+    Alias /nextcloud "/var/www/nextcloud/"
+
+    <Directory /var/www/nextcloud/>
+        Options +FollowSymlinks
+        AllowOverride All
+
+        <IfModule mod_dav.c>
+            Dav off
+        </IfModule>
+
+        SetEnv HOME /var/www/nextcloud
+        SetEnv HTTP_HOME /var/www/nextcloud
+    </Directory>
+
+    ErrorLog /var/log/apache2/nextcloud-error_log
+    CustomLog /var/log/apache2/nextcloud-access_log common
+  </VirtualHost>   
+
+***
+
+  <VirtualHost *:80>
      ServerAdmin admin@example.com
      DocumentRoot /var/www/nextcloud/
      ServerName nextcloud.example.com
@@ -79,7 +100,7 @@ Comandi per scaricare nextcloud:
      ErrorLog ${APACHE_LOG_DIR}/error.log
      CustomLog ${APACHE_LOG_DIR}/access.log combined
 
-</VirtualHost>
+  </VirtualHost>
 
 ***
 
