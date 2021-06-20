@@ -29,11 +29,15 @@ Configurazione MariaDB:
 
 ***
 
-1.      CREATE USER 'username'@'localhost' IDENTIFIED BY 'password';
-1.      CREATE DATABASE IF NOT EXISTS nextcloud CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
-1.      GRANT ALL PRIVILEGES ON nextcloud.* TO 'username'@'localhost';
-1.      FLUSH PRIVILEGES;
-1.      quit;
+>  CREATE USER 'username'@'localhost' IDENTIFIED BY 'password';
+
+>  CREATE DATABASE IF NOT EXISTS nextcloud CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+
+>  GRANT ALL PRIVILEGES ON nextcloud.* TO 'username'@'localhost';
+
+>  FLUSH PRIVILEGES;
+
+>  quit;
 
 ***
 
@@ -43,17 +47,30 @@ Comandi per scaricare nextcloud:
 1.      tar -xjvf latest.tar.bz2 -C /var/www
 1.      rm -f latest.tar.bz2
 1.      chown -R www-data:www-data /var/www/nextcloud
-1.      nano /etc/php/7.3/apache2/php.ini
 
 ***
-        memory_limit = 512M
-        upload_max_filesize = 500M
-        post_max_size = 500M
-        max_execution_time = 300
-        date.timezone = Europe/Rome
+
+Configurazione Apache2
+
 ***
 
-1.      nano /etc/apache2/sites-available/nextcloud.conf
+*      nano /etc/php/7.3/apache2/php.ini
+
+***
+
+>  memory_limit = 512M
+
+>  upload_max_filesize = 500M
+        
+>  post_max_size = 500M
+        
+>  max_execution_time = 300
+        
+>  date.timezone = Europe/Rome
+
+***
+
+*      nano /etc/apache2/sites-available/nextcloud.conf
 
 ***
 
@@ -111,7 +128,6 @@ Comandi per scaricare nextcloud:
 1.      systemctl enable apache2
 
 Ottimizzazioni Nextcloud:
-
 
 1.      nano /var/www/nextcloud/config/config.php
 
