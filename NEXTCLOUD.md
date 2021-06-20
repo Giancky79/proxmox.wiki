@@ -118,6 +118,28 @@ Configurazione Apache2
 
   </VirtualHost>
 
+<VirtualHost *:80>
+ServerAdmin webmaster@localhost
+DocumentRoot /var/www/nextcloud
+Alias /nextcloud "/var/www/nextcloud/"
+ 
+<Directory "/var/www/nextcloud/">
+Options +FollowSymlinks
+AllowOverride All
+ 
+<IfModule mod_dav.c>
+Dav off
+</IfModule>
+ 
+Require all granted
+ 
+SetEnv HOME /var/www/nextcloud
+SetEnv HTTP_HOME /var/www/nextcloud
+</Directory>
+ 
+ErrorLog ${APACHE_LOG_DIR}/nextcloud_error_log
+CustomLog ${APACHE_LOG_DIR}/nextcloud_access_log common
+</VirtualHost>
 ***
 
 1.      a2ensite nextcloud.conf     
