@@ -13,11 +13,11 @@ Features da attivare:
 
 Comandi installazione:
 
-1.      apt update -y && apt upgrade -y && reboot
-1.      dpkg-reconfigure tzdata
-1.      apt install -y mariadb-server apache2 libapache2-mod-php php-xml php-cli php-cgi php-mysql php-mbstring php-gd php-curl php-zip php-intl php-bcmath php-gmp php-apcu php-imagick imagemagick
-1.      systemctl start mariadb && systemctl enable mariadb
-1.      mysql -u root -p 
+1.       apt update -y && apt upgrade -y && reboot
+1.       dpkg-reconfigure tzdata
+1.       apt install -y mariadb-server apache2 php libapache2-mod-php php-xml php-cli php-cgi php-mysql php-mbstring php-gd php-curl php-zip php-intl php-bcmath php-gmp php-apcu php-imagick imagemagick
+1.       systemctl start mariadb && systemctl enable mariadb
+1.       mysql -u root -p 
 
 ***
 
