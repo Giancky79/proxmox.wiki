@@ -15,6 +15,7 @@ Comandi installazione:
 
 *       apt update -y && apt upgrade -y && reboot
 *       dpkg-reconfigure tzdata
+
 *       apt install -y mariadb-server apache2 php libapache2-mod-php php-xml php-cli php-cgi php-mysql php-mbstring php-gd php-curl php-zip php-intl php-bcmath php-gmp php-apcu php-imagick imagemagick
 *       systemctl start mariadb && systemctl enable mariadb
 *       mysql -u root -p 
