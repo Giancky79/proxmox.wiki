@@ -39,3 +39,5 @@ systemctl start mnt-pve-backup.mount
 Dischi vm/lxc proxmox
 
 cd /dev/pve
+
+pvesm free local-lvm:vm-xxx-disk-x
