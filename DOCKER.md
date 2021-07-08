@@ -18,9 +18,9 @@ Comandi installazione:
 
 modalità manuale:
 
-1.      apt update -y && apt upgrade -y && reboot
+*      apt update -y && apt upgrade -y && reboot
 
-1.      dpkg-reconfigure tzdata
+*      dpkg-reconfigure tzdata
  
 1.      apt install -y apt-transport-https ca-certificates curl gnupg2 lsb-release
   
