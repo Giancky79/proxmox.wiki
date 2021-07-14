@@ -148,9 +148,9 @@ systemctl enable zigbee2mqtt.service
 
 #  AGGIORNAMENTO
 
-1.      systemctl stop zigbee2mqtt
-1.      cd /opt/zigbee2mqtt
-1.      source /opt/zigbee2mqtt/bin/activate
+*      systemctl stop zigbee2mqtt
+*      cd /opt/zigbee2mqtt
+*      source /opt/zigbee2mqtt/bin/activate
 
 # Backup configuration
 
@@ -159,9 +159,9 @@ systemctl enable zigbee2mqtt.service
 # Update
 
 
-1.      git checkout HEAD -- npm-shrinkwrap.json
-1.      git pull
-1.      npm ci
+*      git checkout HEAD -- npm-shrinkwrap.json
+*      git pull
+*      npm ci
 
 # Restore configuration
 
