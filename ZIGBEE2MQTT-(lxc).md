@@ -174,3 +174,7 @@ systemctl enable zigbee2mqtt.service
 Touchlink
 
 *      rm -rf node_modules && npm install
+
+
+
+journalctl -u zigbee2mqtt.service -f
