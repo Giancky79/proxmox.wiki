@@ -50,9 +50,11 @@ Immagine di prova:
 
 ***
 
-Docker-compose
+Docker-compose:
 
 *      apt install docker-compose
+
+Aggiornare container con docker compose:
 
 *      docker-compose pull <nome container>
 
