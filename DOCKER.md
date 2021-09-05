@@ -14,31 +14,31 @@ Features da attivare:
 
 ***
 
-Comandi installazione:
+Installazione:
 
-modalità manuale:
+> Modalità manuale:
 
 *      apt update -y && apt upgrade -y && reboot
 
 *      dpkg-reconfigure tzdata
  
-1.      apt install -y apt-transport-https ca-certificates curl gnupg2 lsb-release
+*      apt install -y apt-transport-https ca-certificates curl gnupg2 lsb-release
   
-1.      curl -fsSL https://download.docker.com/linux/debian/gpg | gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
+*      curl -fsSL https://download.docker.com/linux/debian/gpg | gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
 
-1.      echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | tee /etc/apt/sources.list.d/docker.list > /dev/null 
+*      echo "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg] https://download.docker.com/linux/debian $(lsb_release -cs) stable" | tee /etc/apt/sources.list.d/docker.list > /dev/null 
 
-1.      apt update
+*      apt update
 
-1.      apt install docker-ce docker-ce-cli containerd.io
+*      apt install docker-ce docker-ce-cli containerd.io
 
-modalità automatica:
+> Modalità automatica:
 
-1.      apt install -y curl
+*      apt install -y curl
 
-1.      curl -fsSL https://get.docker.com -o get-docker.sh
+*      curl -fsSL https://get.docker.com -o get-docker.sh
 
-1.      sh get-docker.sh
+*      sh get-docker.sh
 
 ***
 
