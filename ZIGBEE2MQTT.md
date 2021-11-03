@@ -14,9 +14,7 @@ da shell proxmox:
 
 *     lsusb
 
-esempio di risposta:
-
-`Bus 001 Device 002: ID 0451:16c8 Texas Instruments, Inc.` 
+esempio di risposta: `Bus 001 Device 002: ID 0451:16c8 Texas Instruments, Inc.` 
 
 *     nano /etc/udev/rules.d/80.rules
 
@@ -30,7 +28,14 @@ Inserire nel file:
 
 *     udevadm trigger
 
-Verificare il corretto riconoscimento
+*     nano /etc/pve/lxc/<id-lxc>.conf
+
+Copiare le seguenti righe in fondo al file:
+
+*     lxc.cgroup.devices.allow: c 189:* rwm
+*     lxc.mount.entry: /dev/z2m dev/ttyACM0 none bind,optional,create=file
+
+Verificare il corretto riconoscimento all'interno di lxc:
 
 *     ls -lah /dev/z2m
 
@@ -38,43 +43,11 @@ Verificare il corretto riconoscimento
 
 *     ls -l /dev/bus/usb/001/002
 
-*     nano /etc/pve/lxc/<id-lxc>.conf
-
-**Copiare le seguenti righe in fondo al file:**
-
-*     lxc.cgroup.devices.allow: c 189:* rwm
-*     lxc.mount.entry: /dev/z2m dev/ttyACM0 none bind,optional,create=file
-
 ***
 
+installazione di zigbee2mqtt:
 
-
-[Unit]
-Description=zigbee2mqtt
-After=network.target
-
-[Service]
-ExecStart=/bin/bash -c 'source /opt/zigbee2mqtt/bin/activate; /opt/zigbee2mqtt/bin/npm start'
-WorkingDirectory=/opt/zigbee2mqtt
-StandardOutput=inherit
-StandardError=inherit
-Restart=always
-User=root
-
-[Install]
-WantedBy=multi-user.target
-
- systemctl enable servicename.service.
-
---------------
-
-
-
-ZIGBEE2MQTT
-
-
-
-apt install git
+*     apt install git
 
 git clone https://github.com/Koenkk/zigbee2mqtt.git /opt/zigbee2mqtt
 
@@ -111,6 +84,30 @@ npm start
 ctrl + c
 
 deactivate
+
+***
+
+[Unit]
+Description=zigbee2mqtt
+After=network.target
+
+[Service]
+ExecStart=/bin/bash -c 'source /opt/zigbee2mqtt/bin/activate; /opt/zigbee2mqtt/bin/npm start'
+WorkingDirectory=/opt/zigbee2mqtt
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
+
+ systemctl enable servicename.service.
+
+--------------
+
+
+
 
 nano /etc/systemd/system/zigbee2mqtt.service
 
