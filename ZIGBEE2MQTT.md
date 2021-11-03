@@ -12,28 +12,42 @@ Features da attivare:
 *     keyctl
 *     nesting
 
-Passaggio fondamentale per riconoscere la chiavetta cc25xx/26xx (conbee2 potrebbe essere lo stesso) dentro lxc:
+Configurare chiavetta cc25xx/26xx dentro lxc:
 
-*lsusb
+da shell proxmox:
 
-Bus 001 Device 002: ID 0451:16c8 Texas Instruments, Inc. 
+*     lsusb
 
-nano /etc/udev/rules.d/80.rules
+esempio di risposta:
 
-SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="16c8", MODE="0777", SYMLINK+="z2m"
+`Bus 001 Device 002: ID 0451:16c8 Texas Instruments, Inc.` 
 
-udevadm trigger
+*     nano /etc/udev/rules.d/80.rules
 
-ls -lah /dev/z2m
+Inserire nel file:
 
-lsusb |grep -i texas
+*     SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="16c8", MODE="0777", SYMLINK+="z2m"
 
- ls -l /dev/bus/usb/001/002
+*     ctrl+x
+*     shift+y
+*     invio
 
-nano /etc/pve/lxc/<id-lxc>.conf
+*     udevadm trigger
 
-lxc.cgroup.devices.allow: c 189:* rwm
-lxc.mount.entry: /dev/z2m dev/ttyACM0 none bind,optional,create=file
+Verificare il corretto riconoscimento
+
+*     ls -lah /dev/z2m
+
+*     lsusb |grep -i texas
+
+*     ls -l /dev/bus/usb/001/002
+
+*     nano /etc/pve/lxc/<id-lxc>.conf
+
+**Copiare le seguenti righe in fondo al file:**
+
+*     lxc.cgroup.devices.allow: c 189:* rwm
+*     lxc.mount.entry: /dev/z2m dev/ttyACM0 none bind,optional,create=file
 
 ***
 
