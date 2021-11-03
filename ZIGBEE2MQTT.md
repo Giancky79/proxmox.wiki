@@ -3,10 +3,6 @@ Info lxc:
 *     Debian 10
 *     Non privilegiato
 
-Tipo di installazione:
-
-*     Venv
-
 Features da attivare:
 
 *     keyctl
