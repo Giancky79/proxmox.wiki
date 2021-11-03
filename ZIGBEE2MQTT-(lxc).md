@@ -1,68 +1,20 @@
-Info:
+Info lxc:
 
 *     Debian 10
 *     Non privilegiato
+
+Tipo di installazione
+
 *     Venv
+
 Features:
 
-kfjf
-fjf
+keyctl
+nesting
 
 
-Passaggio fondamentale per riconoscere la chiavetta cc25xx dentro il contenitore
+Passaggio fondamentale per riconoscere la chiavetta cc25xx dentro lxc:
 
-> inserire 
-
-> inserire
-
-
-
-[Unit]
-Description=zigbee2mqtt
-After=network.target
-
-[Service]
-ExecStart=/bin/bash -c 'source /opt/zigbee2mqtt/bin/activate; /opt/zigbee2mqtt/bin/npm start'
-WorkingDirectory=/opt/zigbee2mqtt
-StandardOutput=inherit
-StandardError=inherit
-Restart=always
-User=root
-
-[Install]
-WantedBy=multi-user.target
-
- systemctl enable servicename.service.
-
-# Aggiornamento Zigbee2mqtt
-
-*      systemctl stop zigbee2mqtt
-
-*      cd /opt/zigbee2mqtt
-
-*      source /opt/zigbee2mqtt/bin/activate
-
-*      cp -R data data-backup
-
-*      git checkout HEAD -- npm-shrinkwrap.json
-
-*      git pull
-
-*      npm ci
-
-*      cp -R data-backup/* data
-
-*      rm -rf data-backup
-
-*      deactivate
-
-*      systemctl start zigbee2mqtt
-
---------------
-
-
-
-ZIGBEE2MQTT
 
 lsusb
 
@@ -84,6 +36,35 @@ nano /etc/pve/lxc/<id-lxc>.conf
 
 lxc.cgroup.devices.allow: c 189:* rwm
 lxc.mount.entry: /dev/z2m dev/ttyACM0 none bind,optional,create=file
+
+***
+
+
+
+[Unit]
+Description=zigbee2mqtt
+After=network.target
+
+[Service]
+ExecStart=/bin/bash -c 'source /opt/zigbee2mqtt/bin/activate; /opt/zigbee2mqtt/bin/npm start'
+WorkingDirectory=/opt/zigbee2mqtt
+StandardOutput=inherit
+StandardError=inherit
+Restart=always
+User=root
+
+[Install]
+WantedBy=multi-user.target
+
+ systemctl enable servicename.service.
+
+--------------
+
+
+
+ZIGBEE2MQTT
+
+
 
 apt install git
 
@@ -164,6 +145,13 @@ systemctl enable zigbee2mqtt.service
 *      git checkout HEAD -- npm-shrinkwrap.json
 *      git pull
 *      npm ci
+
+## in caso di errore 
+
+`error: Your local changes to the following files would be overwritten by merge:`
+`package.json`
+
+*      git checkout HEAD -- package.json
 
 # Restore configuration
 
