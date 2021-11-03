@@ -3,20 +3,18 @@ Info lxc:
 *     Debian 10
 *     Non privilegiato
 
-Tipo di installazione
+Tipo di installazione:
 
 *     Venv
 
-Features:
+Features da attivare:
 
-keyctl
-nesting
+*     keyctl
+*     nesting
 
+Passaggio fondamentale per riconoscere la chiavetta cc25xx/26xx (conbee2 potrebbe essere lo stesso) dentro lxc:
 
-Passaggio fondamentale per riconoscere la chiavetta cc25xx dentro lxc:
-
-
-lsusb
+*lsusb
 
 Bus 001 Device 002: ID 0451:16c8 Texas Instruments, Inc. 
 
