@@ -20,7 +20,7 @@ esempio di risposta: `Bus 001 Device 002: ID 0451:16c8 Texas Instruments, Inc.`
 
 Inserire nel file:
 
-*     SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="16c8", MODE="0777", SYMLINK+="z2m"
+*      SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="16c8", MODE="0777", SYMLINK+="z2m"
 
 *     ctrl+x
 *     shift+y
