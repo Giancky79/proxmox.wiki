@@ -35,7 +35,7 @@ Copiare le seguenti righe in fondo al file:
 *     lxc.cgroup.devices.allow: c 189:* rwm
 *     lxc.mount.entry: /dev/z2m dev/ttyACM0 none bind,optional,create=file
 
-Verificare il corretto riconoscimento all'interno di lxc:
+Verificare il corretto riconoscimento via shell proxmox:
 
 *     ls -lah /dev/z2m
 
