@@ -7,47 +7,55 @@ Info:
 *      apt install nut
 
 ***
+
 ## Configurazione:
 
 *      nano /etc/nut/nut.conf
 
-***
-   
-    `MODE=netserver`
+
+       MODE=netserver
 
 ***
 
-nano /etc/nut/ups.conf
-[eaton]
-      driver = usbhid-ups
-      port = auto
-      desc = "Eaton 5E"
+*      nano /etc/nut/ups.conf
+
+
+       [eaton]
+            driver = usbhid-ups
+            port = auto
+            desc = "Eaton 5E"
 
 ***
 
-nano /etc/nut/upsd.conf
-  LISTEN 127.0.0.1 3493
-  LISTEN ::1 3493
-  LISTEN IP-PROXMOX 3493
+*      nano /etc/nut/upsd.conf
+
+
+       LISTEN 127.0.0.1 3493
+       LISTEN ::1 3493
+       LISTEN IP-PROXMOX 3493
 
 ***
 
-nano /etc/nut/upsd.users
-[admin]
-      password = mypass
-      actions = SET
-      instcmds = ALL
+*      nano /etc/nut/upsd.users
 
-[slave]<--- nome user
-      password = "test1234"
-      upsmon slave
+
+       [admin]
+             password = mypass
+             actions = SET
+             instcmds = ALL
+
+       [slave]<--- nome user
+             password = "test1234"
+             upsmon slave
 
 ***
 
-nano /etc/nut/upsmon.conf
-MONITOR eaton@localhost 1 <nome user> <password> slave
+*      nano /etc/nut/upsmon.conf
 
-SHUTDOWNCMD "/sbin/shutdown -h now"
+
+       MONITOR eaton@localhost 1 <nome user> <password> slave
+
+       SHUTDOWNCMD "/sbin/shutdown -h now"
 
 ***
 
