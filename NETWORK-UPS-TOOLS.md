@@ -44,7 +44,7 @@ Info:
              actions = SET
              instcmds = ALL
 
-       [slave]<--- nome user
+       [upsmon]
              password = "test1234"
              upsmon slave
 
