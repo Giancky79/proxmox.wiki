@@ -44,7 +44,7 @@ Info:
              actions = SET
              instcmds = ALL
 
-       [upsmon]
+       [user] 
              password = "test1234"
              upsmon slave
 
@@ -52,10 +52,9 @@ Info:
 
 *      nano /etc/nut/upsmon.conf
 
-
        MONITOR eaton@localhost 1 <nome user> <password> slave
 
-       SHUTDOWNCMD "/sbin/shutdown -h now"
+       SHUTDOWNCMD "/sbin/shutdown -h now"  <---cercate il rigo e cambiate
 
 ***
 
