@@ -58,7 +58,7 @@ Info:
 
 ***
 
-*      service nut-server restart
+*      systemctl restart nut-server
 
 ***
 
