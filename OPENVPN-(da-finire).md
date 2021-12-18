@@ -17,7 +17,7 @@ Da shell proxmox aggiungere la seguente configurazione:
 
 ***
 
-    lxc.cgroup.devices.allow: c 10:200 rwm
+    lxc.cgroup2.devices.allow: c 10:200 rwm
     lxc.mount.entry: /dev/net dev/net none bind,create=dir
 
 ***
