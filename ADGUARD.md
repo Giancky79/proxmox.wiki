@@ -16,4 +16,15 @@ Comandi installazione:
 
 
 
+
+Adguard prova nuova installazione
+
+
+/opt/AdGuardHome/AdGuardHome.yaml
+
+
 /opt/AdGuardHome/AdGuardHome -s start|stop|restart|status|install|uninstall
+
+
+wget https://static.adguard.com/adguardhome/release/AdGuardHome_linux_amd64.tar.gz
+tar xvf AdGuardHome_linux_amd64.tar.gz
