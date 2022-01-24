@@ -1,6 +1,6 @@
 Info lxc:
 
-*     Debian 10
+*     Debian 11
 *     Non privilegiato
 
 Features da attivare:
@@ -8,7 +8,7 @@ Features da attivare:
 *     keyctl
 *     nesting
 
-Configurare chiavetta cc25xx/26xx dentro lxc:
+Configurare chiavetta cc25xx/26xx senza supporto usb dentro lxc:
 
 da shell proxmox:
 
@@ -26,7 +26,7 @@ Inserire nel file:
 *     shift+y
 *     invio
 
-*     udevadm trigger
+*     udevadm control --reload-rules && udevadm trigger
 
 *     nano /etc/pve/lxc/<id-lxc>.conf
 
@@ -39,9 +39,38 @@ Verificare il corretto riconoscimento via shell proxmox:
 
 *     ls -lah /dev/z2m
 
-*     lsusb |grep -i texas
+***
 
-*     ls -l /dev/bus/usb/001/002
+Configurare chiavetta cc25xx/26xx con supporto usb dentro lxc:
+
+da shell proxmox:
+
+*     lsusb
+
+esempio di risposta: `Bus 001 Device 003: ID 1a86:7523 QinHeng Electronics CH340 serial converter`
+
+*     nano /etc/udev/rules.d/99-usb-serial.rules
+
+Inserire nel file:
+
+*     SUBSYSTEMS=="usb", KERNEL=="ttyUSB*", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", SYMLINK+="z2m", MODE="0777", GROUP="dialout" 
+
+*     ctrl+x
+*     shift+y
+*     invio
+
+*     udevadm control --reload-rules && udevadm trigger
+
+*     nano /etc/pve/lxc/<id-lxc>.conf
+
+Copiare le seguenti righe in fondo al file:
+
+*     lxc.cgroup.devices.allow: c 189:* rwm
+*     lxc.mount.entry: /dev/z2m dev/ttyUSB0 none bind,optional,create=file
+
+Verificare il corretto riconoscimento via shell proxmox:
+
+*     ls -lah /dev/z2m
 
 ***
 
