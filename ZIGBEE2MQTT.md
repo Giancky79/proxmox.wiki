@@ -76,90 +76,41 @@ Verificare il corretto riconoscimento via shell proxmox:
 
 installazione di zigbee2mqtt:
 
-*     apt install git
+*     apt install -y nodejs npm git make g++ gcc
 
-git clone https://github.com/Koenkk/zigbee2mqtt.git /opt/zigbee2mqtt
+*     git clone https://github.com/Koenkk/zigbee2mqtt.git /opt/zigbee2mqtt
 
-chown -R root:root /opt/zigbee2mqtt
+*     cd /opt/zigbee2mqtt
 
-cd /opt/zigbee2mqtt
+*     npm ci
 
-apt install -y python3-venv
-
-python3 -m venv .
-
-source /opt/zigbee2mqtt/bin/activate
-
-pip install --upgrade pip wheel setuptools
-
-pip install nodeenv
-
-nodeenv -p -n 10.15.1
-
-deactivate
-
-source /opt/zigbee2mqtt/bin/activate
-
-cd /opt/zigbee2mqtt
-
-npm ci
-
-deactivate
-
-source /opt/zigbee2mqtt/bin/activate
-
-npm start
-
-ctrl + c
-
-deactivate
+*     npm start
 
 ***
 
-[Unit]
-Description=zigbee2mqtt
-After=network.target
+*     nano /etc/systemd/system/zigbee2mqtt.service
 
-[Service]
-ExecStart=/bin/bash -c 'source /opt/zigbee2mqtt/bin/activate; /opt/zigbee2mqtt/bin/npm start'
-WorkingDirectory=/opt/zigbee2mqtt
-StandardOutput=inherit
-StandardError=inherit
-Restart=always
-User=root
+>     [Unit]
+>     Description=zigbee2mqtt
+>     After=network.target
+>     [Service]
+>     ExecStart=/usr/bin/npm start
+>     WorkingDirectory=/opt/zigbee2mqtt
+>     StandardOutput=inherit
+>     # Or use StandardOutput=null if you don't want Zigbee2MQTT messages filling syslog, for more options see systemd.exec(5)
+>     StandardError=inherit
+>     Restart=always
+>     User=root
+>     [Install]
+>     WantedBy=multi-user.target
 
-[Install]
-WantedBy=multi-user.target
+***
 
- systemctl enable servicename.service.
+*     systemctl start zigbee2mqtt
 
---------------
+*     systemctl status zigbee2mqtt.service
 
-
-
-
-nano /etc/systemd/system/zigbee2mqtt.service
-
-[Unit]
-Description=zigbee2mqtt
-After=network.target
-
-[Service]
-ExecStart=/bin/bash -c 'source /opt/zigbee2mqtt/bin/activate; /opt/zigbee2mqtt/bin/npm start'
-WorkingDirectory=/opt/zigbee2mqtt
-StandardOutput=inherit
-StandardError=inherit
-Restart=always
-User=root
-
-[Install]
-WantedBy=multi-user.target
-
-systemctl start zigbee2mqtt
-
-systemctl status zigbee2mqtt.service
-
-systemctl enable zigbee2mqtt.service
+*     systemctl enable zigbee2mqtt.service
 
 ***
 
@@ -167,14 +118,12 @@ systemctl enable zigbee2mqtt.service
 
 *      systemctl stop zigbee2mqtt
 *      cd /opt/zigbee2mqtt
-*      source /opt/zigbee2mqtt/bin/activate
 
 # Backup configuration
 
 *      cp -R data data-backup
 
 # Update
-
 
 *      git checkout HEAD -- npm-shrinkwrap.json
 *      git pull
@@ -201,4 +150,4 @@ Touchlink
 
 
 
-journalctl -u zigbee2mqtt.service -f
+*      journalctl -u zigbee2mqtt.service -f
