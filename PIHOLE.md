@@ -1,6 +1,6 @@
 Info lxc:
 
-*      Debian 10 
+*      Debian 11
 *      Non privilegiato 
 
 ***
@@ -35,7 +35,7 @@ Liste per pihole:
 
 ADS and Privacy
 1.     https://adaway.org/hosts.txt
-1.     https://v.firebog.net/hosts/AdguardDNS.txt
+1.      https://v.firebog.net/hosts/AdguardDNS.txt
 1.     https://filtri-dns.ga/filtri.txt
 
 ADS and Privacy more aggressive (they can block regular traffic)
