@@ -104,3 +104,5 @@ remote_ups_password: password
 /etc/udev/rules.d/90-nut-ups.rules
 
 ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="0764", ATTR{idProduct}=="0501", MODE="0660", GROUP="nut"
+
+service udev restart
