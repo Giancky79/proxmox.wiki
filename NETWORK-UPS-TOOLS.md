@@ -100,3 +100,7 @@ remote_ups_host: ip proxmox
 remote_ups_name: nome dispositivo
 remote_ups_user: user
 remote_ups_password: password
+
+/etc/udev/rules.d/90-nut-ups.rules
+
+ACTION=="add", SUBSYSTEM=="usb", ATTR{idVendor}=="0764", ATTR{idProduct}=="0501", MODE="0660", GROUP="nut"
