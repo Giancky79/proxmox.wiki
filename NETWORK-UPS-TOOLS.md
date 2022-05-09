@@ -30,9 +30,9 @@ Info:
 *      nano /etc/nut/upsd.conf
 
 
-       LISTEN 127.0.0.1 3493
-       LISTEN ::1 3493
-       LISTEN IP-PROXMOX 3493
+              LISTEN 127.0.0.1 3493
+              LISTEN ::1 3493
+              LISTEN IP-PROXMOX 3493
 
 ***
 
@@ -52,9 +52,11 @@ Info:
 
 *      nano /etc/nut/upsmon.conf
 
-       MONITOR eaton@localhost 1 <nome user> <password> slave
+             MONITOR eaton@localhost 1 <nome user> <password> slave
 
-       SHUTDOWNCMD "/sbin/shutdown -h now"  <---cercate il rigo e cambiate
+             POWERDOWNFLAG /etc/killpower
+
+             SHUTDOWNCMD "/sbin/shutdown -h now"  <---cercate il rigo e cambiate
 
 ***
 
