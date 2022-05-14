@@ -63,17 +63,15 @@ Aggiornare container con docker compose:
 
 ***
 
+
+
+
 nano /etc/ssh/sshd_config
 
 PermitRootLogin yes
 
 systemctl restart ssh
 
-### N.B. con proxmox 5.x (per la 6 non c'è bisogno), per avviare docker in lxc, bisogna aggiungere una stringa attraverso la shell di proxmox [fonte](https://forum.proxmox.com/threads/docker-in-lxc-problem-after-pve-kernel-update.56948):
-
-  > nano /etc/pve/nodes/pve/lxc/xxx.conf #(xxx è il numero di contenitore)
-
-  > `lxc.apparmor.raw: mount,`
 
 ### Per condividere le USB in lxc (se avviate senza non partiranno i container che usano le usb attivate), bisogna aggiungere queste stringhe, nel file di configurazione del lxc, attraverso la shell di proxmox (non la console del contenitore)
 
