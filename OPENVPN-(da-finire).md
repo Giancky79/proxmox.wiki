@@ -1,6 +1,6 @@
 Info lxc:
 
-*      Debian 10 
+*      Debian 11
 *      Non privilegiato 
 
 ***
