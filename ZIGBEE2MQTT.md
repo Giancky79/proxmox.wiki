@@ -54,8 +54,11 @@ esempio di risposta: `Bus 001 Device 003: ID 1a86:7523 QinHeng Electronics CH340
 Inserire nel file:
 
 *     SUBSYSTEMS=="usb", KERNEL=="ttyUSB*", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", SYMLINK+="z2m", MODE="0744", GROUP="dialout" 
-      ~SUBSYSTEM=="tty"~
-come ~~ this ~~
+      
+
+
+~~SUBSYSTEM=="tty"~~
+    
 
 
 *     ctrl+x
@@ -63,7 +66,8 @@ come ~~ this ~~
 *     invio
 
 *     udevadm control --reload-rules
-*     udevadm control --reload-rules && udevadm trigger
+
+~~udevadm control --reload-rules && udevadm trigger~~
 
 *     nano /etc/pve/lxc/<id-lxc>.conf
 
