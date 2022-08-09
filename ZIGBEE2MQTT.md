@@ -2,6 +2,7 @@ Info lxc:
 
 *     Debian 11
 *     Non privilegiato
+*     1 gb ram
 
 Features da attivare:
 
@@ -84,6 +85,10 @@ Verificare il corretto riconoscimento via shell proxmox:
 
 installazione di zigbee2mqtt:
 
+*     apt install -y curl
+
+*     curl -fsSL https://deb.nodesource.com/setup_16.x | bash -
+
 *     apt install -y nodejs npm git make g++ gcc
 
 *     git clone https://github.com/Koenkk/zigbee2mqtt.git /opt/zigbee2mqtt
@@ -155,7 +160,6 @@ installazione di zigbee2mqtt:
 Touchlink
 
 *      rm -rf node_modules && npm install
-
 
 
 *      journalctl -u zigbee2mqtt.service -f
