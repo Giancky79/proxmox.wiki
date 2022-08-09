@@ -17,6 +17,12 @@ Comandi per installazione:
 
 *      apt install mosquitto
 
+*      cd /etc/mosquitto
+
+*      mosquitto_passwd -c passwords <nome utente>
+
+*      nano /etc/mosquitto/conf.d/mosquitto.conf
+
 ***
 
 >     ##
@@ -40,8 +46,3 @@ Comandi per installazione:
 >     protocol mqtt
 
 ***
-
-+      cd /etc/mosquitto
-
-*      mosquitto_passwd -c passwords <nome utente>
-
