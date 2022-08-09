@@ -16,17 +16,17 @@ da shell proxmox:
 
 esempio di risposta: `Bus 001 Device 002: ID 0451:16c8 Texas Instruments, Inc.` 
 
-*     nano /etc/udev/rules.d/80.rules
+*     nano /etc/udev/rules.d/99-zigbee-serial.rules
 
 Inserire nel file:
 
-*      SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="16c8", MODE="0777", SYMLINK+="z2m"
+*      SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="16c8", MODE="0744", SYMLINK+="z2m"
 
 *     ctrl+x
 *     shift+y
 *     invio
 
-*     udevadm control --reload-rules && udevadm trigger
+*     udevadm control --reload-rules
 
 *     nano /etc/pve/lxc/<id-lxc>.conf
 
@@ -49,16 +49,20 @@ da shell proxmox:
 
 esempio di risposta: `Bus 001 Device 003: ID 1a86:7523 QinHeng Electronics CH340 serial converter`
 
-*     nano /etc/udev/rules.d/99-usb-serial.rules
+*     nano /etc/udev/rules.d/99-zigbee-serial.rules
 
 Inserire nel file:
 
-*     SUBSYSTEMS=="usb", KERNEL=="ttyUSB*", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", SYMLINK+="z2m", MODE="0777", GROUP="dialout" 
+*     SUBSYSTEMS=="usb", KERNEL=="ttyUSB*", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", SYMLINK+="z2m", MODE="0744", GROUP="dialout" 
+      ~SUBSYSTEM=="tty"~
+come ~~ this ~~
+
 
 *     ctrl+x
 *     shift+y
 *     invio
 
+*     udevadm control --reload-rules
 *     udevadm control --reload-rules && udevadm trigger
 
 *     nano /etc/pve/lxc/<id-lxc>.conf
