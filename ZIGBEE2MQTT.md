@@ -138,7 +138,6 @@ installazione di zigbee2mqtt:
 
 # Update
 
-*      git checkout HEAD -- npm-shrinkwrap.json
 *      git pull
 *      npm ci
 
