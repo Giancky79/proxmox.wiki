@@ -21,7 +21,7 @@ esempio di risposta: `Bus 001 Device 002: ID 0451:16c8 Texas Instruments, Inc.`
 
 Inserire nel file:
 
-*      SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="16c8", MODE="0744", SYMLINK+="z2m"
+*      SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="16c8", SYMLINK+="z2m", MODE="0744", OWNER="root", GROUP="dialout"
 
 *     ctrl+x
 *     shift+y
@@ -29,11 +29,13 @@ Inserire nel file:
 
 *     udevadm control --reload-rules
 
+
+
 *     nano /etc/pve/lxc/<id-lxc>.conf
 
 Copiare le seguenti righe in fondo al file:
 
-*     lxc.cgroup.devices.allow: c 189:* rwm
+*     lxc.cgroup2.devices.allow: c 189:* rwm
 *     lxc.mount.entry: /dev/z2m dev/ttyACM0 none bind,optional,create=file
 
 Verificare il corretto riconoscimento via shell proxmox:
@@ -74,7 +76,7 @@ Inserire nel file:
 
 Copiare le seguenti righe in fondo al file:
 
-*     lxc.cgroup.devices.allow: c 189:* rwm
+*     lxc.cgroup2.devices.allow: c 189:* rwm
 *     lxc.mount.entry: /dev/z2m dev/ttyUSB0 none bind,optional,create=file
 
 Verificare il corretto riconoscimento via shell proxmox:
