@@ -29,28 +29,25 @@ Inserire nel file:
 
 *     udevadm control --reload-rules
 
-
+*     ls -la /dev/ttyACM0
 
 *     nano /etc/pve/lxc/<id-lxc>.conf
 
 Copiare le seguenti righe in fondo al file:
 
-*     lxc.cgroup2.devices.allow: c 189:* rwm
+*     lxc.cgroup2.devices.allow: c 166:* rwm
 *     lxc.mount.entry: /dev/z2m dev/ttyACM0 none bind,optional,create=file
 
 Verificare il corretto riconoscimento via shell proxmox:
 
-*     ls -lah /dev/z2m
+*     ls -la /dev/z2m
 
 ***
 
-Configurare chiavetta cc25xx/26xx con supporto usb dentro lxc:
+Configurare chiavetta sonoff usb3 zigbee serie-P:
 
 da shell proxmox:
 
-*     lsusb
-
-esempio di risposta: `Bus 001 Device 003: ID 1a86:7523 QinHeng Electronics CH340 serial converter`
 
 *     nano /etc/udev/rules.d/99-zigbee-serial.rules
 
@@ -60,7 +57,7 @@ Inserire nel file:
       
 
 
-~~SUBSYSTEM=="tty"~~
+~~SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}==“”, SYMLINK+="sonoff", MODE="0744", OENER=“root”, GROUP="dialout"~~
     
 
 
@@ -68,20 +65,24 @@ Inserire nel file:
 *     shift+y
 *     invio
 
-*     udevadm control --reload-rules
+*     udevadm control --reload-rules && udevadm trigger
 
-~~udevadm control --reload-rules && udevadm trigger~~
+*     ls -la /dev/ttyUSB0
 
 *     nano /etc/pve/lxc/<id-lxc>.conf
 
 Copiare le seguenti righe in fondo al file:
 
-*     lxc.cgroup2.devices.allow: c 189:* rwm
-*     lxc.mount.entry: /dev/z2m dev/ttyUSB0 none bind,optional,create=file
+*     lxc.cgroup2.devices.allow: c 188:* rwm
+*     lxc.mount.entry: /dev/sonoff dev/ttyUSB0 none bind,optional,create=file
 
 Verificare il corretto riconoscimento via shell proxmox:
 
-*     ls -lah /dev/z2m
+*     ls -la /dev/sonoff
+
+***
+
+Conbee2 
 
 ***
 
