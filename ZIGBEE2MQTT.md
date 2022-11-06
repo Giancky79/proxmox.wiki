@@ -15,13 +15,13 @@ da shell proxmox:
 
 *     lsusb
 
-esempio di risposta: `Bus 001 Device 002: ID 0451:16c8 Texas Instruments, Inc.` 
+esempio di risposta: `ID 0451:16c8 Texas Instruments, Inc.` 
 
 *     nano /etc/udev/rules.d/99-zigbee-serial.rules
 
 Inserire nel file:
 
-*      SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="16c8", SYMLINK+="z2m", MODE="0744", OWNER="root", GROUP="dialout"
+*      SUBSYSTEM=="tty", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="16c8", MODE="0666", OWNER="root", GROUP="dialout", SYMLINK+="z2m"
 
 *     ctrl+x
 *     shift+y
@@ -29,7 +29,15 @@ Inserire nel file:
 
 *     udevadm control --reload-rules
 
+Verificare il corretto riconoscimento via shell proxmox:
+
+*     ls -la /dev/z2m
+
+esempio di risposta: `root root ...... /dev/z2m -> ttyACM0`
+
 *     ls -la /dev/ttyACM0
+
+esempio di risposta: `root dialout 166, ..... /dev/ttyACM0`
 
 *     nano /etc/pve/lxc/<id-lxc>.conf
 
@@ -37,10 +45,6 @@ Copiare le seguenti righe in fondo al file:
 
 *     lxc.cgroup2.devices.allow: c 166:* rwm
 *     lxc.mount.entry: /dev/z2m dev/ttyACM0 none bind,optional,create=file
-
-Verificare il corretto riconoscimento via shell proxmox:
-
-*     ls -la /dev/z2m
 
 ***
 
@@ -65,9 +69,17 @@ Inserire nel file:
 *     shift+y
 *     invio
 
-*     udevadm control --reload-rules && udevadm trigger
+*     udevadm control --reload-rules
+
+Verificare il corretto riconoscimento via shell proxmox:
+
+*     ls -la /dev/sonoff
+
+esempio di risposta: `root root ..... /dev/sonoff -> ttyUSB0`
 
 *     ls -la /dev/ttyUSB0
+
+esempio di risposta: `root dialout 188, .....  /dev/ttyUSB0`
 
 *     nano /etc/pve/lxc/<id-lxc>.conf
 
@@ -76,9 +88,7 @@ Copiare le seguenti righe in fondo al file:
 *     lxc.cgroup2.devices.allow: c 188:* rwm
 *     lxc.mount.entry: /dev/sonoff dev/ttyUSB0 none bind,optional,create=file
 
-Verificare il corretto riconoscimento via shell proxmox:
 
-*     ls -la /dev/sonoff
 
 ***
 
