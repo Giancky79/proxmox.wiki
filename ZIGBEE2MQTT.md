@@ -52,18 +52,19 @@ Configurare chiavetta sonoff usb3 zigbee serie-P:
 
 da shell proxmox:
 
+*     lsusb
+
+esempio di risposta: `ID 10c4:ea60 Silicon Labs CP210x UART Bridge` 
+
+*     udevadm info -a -n /dev/ttyUSB0 | grep '{serial}'
+
+esempio di risposta: `ATTRS{serial}=="ad456fr67t8f8yhg9fd"
 
 *     nano /etc/udev/rules.d/99-zigbee-serial.rules
 
 Inserire nel file:
 
-*     SUBSYSTEMS=="usb", KERNEL=="ttyUSB*", ATTRS{idVendor}=="1a86", ATTRS{idProduct}=="7523", SYMLINK+="z2m", MODE="0744", GROUP="dialout" 
-      
-
-
-~~SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}==“”, SYMLINK+="sonoff", MODE="0744", OENER=“root”, GROUP="dialout"~~
-    
-
+*     `SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}=="ad456fr67t8f8yhg9fd", OWNER="root", GROUP="dialout", SYMLINK+="sonoff"`  
 
 *     ctrl+x
 *     shift+y
@@ -87,8 +88,6 @@ Copiare le seguenti righe in fondo al file:
 
 *     lxc.cgroup2.devices.allow: c 188:* rwm
 *     lxc.mount.entry: /dev/sonoff dev/ttyUSB0 none bind,optional,create=file
-
-
 
 ***
 
