@@ -139,32 +139,34 @@ installazione di zigbee2mqtt:
 
 ***
 
-#  AGGIORNAMENTO
+AGGIORNAMENTO
 
 *      systemctl stop zigbee2mqtt
-*      cd /opt/zigbee2mqtt
 
-# Backup configuration
+*      cd /opt/zigbee2mqtt
 
 *      cp -R data data-backup
 
-# Update
-
 *      git pull
+
 *      npm ci
 
-## in caso di errore 
+***
+
+in caso di errore 
 
 `error: Your local changes to the following files would be overwritten by merge:`
 `package.json`
 
 *      git checkout HEAD -- package.json
 
-# Restore configuration
+***
 
-1.      cp -R data-backup/* data
-1.      rm -rf data-backup
-1.      systemctl start zigbee2mqtt
+*      cp -R data-backup/* data
+
+*      rm -rf data-backup
+
+*      systemctl start zigbee2mqtt
 
 
 ***
