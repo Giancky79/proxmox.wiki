@@ -34,18 +34,16 @@ Per aggiornare da terminale:
 Liste per pihole:
 
 ADS and Privacy
-1.     https://adaway.org/hosts.txt
-1.      https://v.firebog.net/hosts/AdguardDNS.txt
-1.     https://filtri-dns.ga/filtri.txt
+1.     https://raw.githubusercontent.com/AdAway/adaway.github.io/master/hosts.txt
+1.     https://v.firebog.net/hosts/AdguardDNS.txt
+1.     https://filtri-dns.ga/filtri.txtt
 
 ADS and Privacy more aggressive (they can block regular traffic)
 1.     https://v.firebog.net/hosts/Easylist.txt
-1.     https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt
 
 Malware
 1.     https://urlhaus.abuse.ch/downloads/rpz/ or https://urlhaus.abuse.ch/downloads/hostfile/
-1.     https://infosec.cert-pa.it/analyze/listdomains.txt
-1.     https://infosharing.cybersaiyan.it/feeds/CS-PIHOLE
+
 
 Phishing
 1.     https://phishing.army/download/phishing_army_blocklist_extended.txt
