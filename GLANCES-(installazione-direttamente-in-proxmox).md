@@ -1,16 +1,16 @@
 
 
-> wget -O- https://bit.ly/glances | /bin/bash
+>     wget -O- https://bit.ly/glances | /bin/bash
 
 
-> nano /etc/systemd/system/glances.service
+>     nano /usr/lib/systemd/system/glances.service
 
-
+copiare questo contenuto:
 
 ***
 
 [Unit]
-- Description=Glances
+- Description = Glances in Web Server Mode
 - After=network.target
 
 [Service]
@@ -24,11 +24,12 @@
 ***
 
 
-> systemctl enable glances.service
+>     systemctl enable glances.service
 
-> systemctl start glances.service
+>     systemctl start glances.service
 
-> ip-glances:61208
+>     systemctl status glances.service
+
 
 
 GLANCES PYTHON
@@ -43,7 +44,7 @@ GLANCES PYTHON
 
 se si avvia correttamente renderlo automatico 
 
->      nano /usr/lib/systemd/system/glancesweb.service
+>      nano /usr/lib/systemd/system/glances.service
 
 ***
 
@@ -60,8 +61,8 @@ se si avvia correttamente renderlo automatico
 ***
 
 
->     systemctl enable glancesweb.service
+>     systemctl enable glances.service
 
->     systemctl start glancesweb.service
+>     systemctl start glances.service
 
->     systemctl status glancesweb.service
+>     systemctl status glances.service
