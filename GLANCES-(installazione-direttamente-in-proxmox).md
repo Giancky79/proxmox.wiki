@@ -1,11 +1,9 @@
-
+Direttamente nell'host
 
 >     wget -O- https://bit.ly/glances | /bin/bash
 
 
->     nano /usr/lib/systemd/system/glances.service
-
-copiare questo contenuto:
+>     nano /etc/systemd/system/glances.service
 
 ***
 
@@ -44,19 +42,21 @@ GLANCES PYTHON
 
 se si avvia correttamente renderlo automatico 
 
->      nano /usr/lib/systemd/system/glances.service
+>      nano /etc/systemd/system/glances.service
 
 ***
 
 [Unit]
 - Description = Glances in Web Server Mode
-- After = network.target
+- After=network.target
 
 [Service]
-- ExecStart = /usr/local/bin/glances  -w  -t  5
+- ExecStart=/usr/local/bin/glances -w
+- Restart=on-abort
+- RemainAfterExit=yes
 
 [Install]
-- WantedBy = multi-user.target
+- WantedBy=multi-user.target
 
 ***
 
