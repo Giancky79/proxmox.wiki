@@ -1,6 +1,6 @@
 Info lxc:
 
-*     Debian 10
+*     Debian 11
 *     Privilegiato
 
 ***
@@ -28,7 +28,7 @@ Comandi da lanciare:
 
 *      rm /etc/nginx/sites-enabled/default
 
-*      apt install -y certbot && reboot
+*      apt install -y certbot python3-certbot-nginx && reboot
 
 *      certbot certonly --nginx #(avrete le vostre chiavi fullchain e privkey per accedere in https)
 
