@@ -28,7 +28,7 @@ Comandi da lanciare:
 
 *      rm /etc/nginx/sites-enabled/default
 
-*      apt install -y certbot python-certbot-nginx && reboot
+*      apt install -y certbot && reboot
 
 *      certbot certonly --nginx #(avrete le vostre chiavi fullchain e privkey per accedere in https)
 
