@@ -64,7 +64,7 @@ esempio di risposta: `ATTRS{serial}=="ad456fr67t8f8yhg9fd"
 
 Inserire nel file:
 
-*     `SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}=="ad456fr67t8f8yhg9fd", MODE="0666", OWNER="root", GROUP="dialout", SYMLINK+="sonoff"`  
+*     SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idProduct}=="ea60", ATTRS{serial}=="ad456fr67t8f8yhg9fd", MODE="0666", OWNER="root", GROUP="dialout", SYMLINK+="sonoff"  
 
 *     ctrl+x
 *     shift+y
