@@ -109,6 +109,10 @@ installazione di zigbee2mqtt:
 
 *     npm ci
 
+*     nano data/configuration.yaml
+
+copiate come configurazione minima [questo](https://github.com/Giancky79/proxmox/blob/master/configuration.yaml)
+
 *     npm start
 
 ***
