@@ -87,7 +87,7 @@ esempio di risposta: `root dialout 188, .....  /dev/ttyUSB0`
 Copiare le seguenti righe in fondo al file:
 
 *     lxc.cgroup2.devices.allow: c 188:* rwm
-*     lxc.mount.entry: /dev/sonoff dev/ttyUSB0 none bind,optional,create=file
+*     lxc.mount.entry: /dev/sonoff dev/ttyACM0 none bind,optional,create=file
 
 ***
 
