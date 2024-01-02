@@ -1,6 +1,6 @@
 Info lxc:
 
-*     Debian 11
+*     Debian 12
 *     Privilegiato
 
 ***
@@ -30,7 +30,11 @@ Comandi da lanciare:
 
 *      apt install -y certbot python3-certbot-nginx && reboot
 
-*      certbot certonly --nginx #(avrete le vostre chiavi fullchain e privkey per accedere in https)
+***
+
+con questo comando avrete le vostre chiavi fullchain e privkey per accedere in https
+
+*      certbot certonly --nginx -d #<nome dominio>
 
 ***
 
