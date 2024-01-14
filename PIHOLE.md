@@ -1,6 +1,6 @@
 Info lxc:
 
-*      Debian 11
+*      Debian 12
 *      Non privilegiato 
 
 ***
@@ -21,13 +21,13 @@ Comandi da lanciare:
 
 Non serve ricordare la password fornita alla fine dell'installazione, da terminale:
 
-*      pihole -a -p
+*     sudo pihole -a -p
 
 ***
 
 Per aggiornare da terminale:
 
-*      pihole -up
+*     sudo pihole -up
 
 ***
 
