@@ -168,6 +168,8 @@ AGGIORNAMENTO
 
 all’interno va eliminato tutti i sudo che trovate, quando salvate, date come nome update1.sh
 
+*      chmod +x update1.sh
+
 *      ./update1.sh
 
 
@@ -182,18 +184,3 @@ in caso di errore
 *      git checkout HEAD -- package.json
 
 ***
-
-*      cp -R data-backup/* data
-
-*      rm -rf data-backup
-
-*      systemctl start zigbee2mqtt
-
-
-***
-Touchlink
-
-*      rm -rf node_modules && npm install
-
-
-*      journalctl -u zigbee2mqtt.service -f
