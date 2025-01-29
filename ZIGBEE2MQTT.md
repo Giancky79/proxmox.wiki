@@ -101,19 +101,23 @@ installazione di zigbee2mqtt:
 
 *     curl -fsSL https://deb.nodesource.com/setup_20.x | bash -
 
-*     apt install -y nodejs
+*     apt-get install -y nodejs git make g++ gcc libsystemd-dev
 
-*     git clone https://github.com/Koenkk/zigbee2mqtt.git /opt/zigbee2mqtt
+*     npm install -g pnpm
+      
+*     git clone --depth 1 https://github.com/Koenkk/zigbee2mqtt.git /opt/zigbee2mqtt
 
 *     cd /opt/zigbee2mqtt
 
-*     npm ci
+*     pnpm i --frozen-lockfile
+
+*     pnpm run build
 
 *     nano data/configuration.yaml
 
 copiate come configurazione minima [questo](https://github.com/Giancky79/proxmox/blob/master/configuration.yaml)
 
-*     npm start
+*     pnpm start
 
 ***
 
@@ -122,13 +126,18 @@ copiate come configurazione minima [questo](https://github.com/Giancky79/proxmox
 >     [Unit]
 >     Description=zigbee2mqtt
 >     After=network.target
+
 >     [Service]
->     ExecStart=/usr/bin/npm start
+>     Environment=NODE_ENV=production
+>     Type=notify
+>     ExecStart=/usr/bin/node index.js
 >     WorkingDirectory=/opt/zigbee2mqtt
 >     StandardOutput=inherit
 >     # Or use StandardOutput=null if you don't want Zigbee2MQTT messages filling syslog, for more options see systemd.exec(5)
 >     StandardError=inherit
+>     WatchdogSec=10s
 >     Restart=always
+>     RestartSec=10s
 >     User=root
 >     [Install]
 >     WantedBy=multi-user.target
@@ -139,21 +148,29 @@ copiate come configurazione minima [questo](https://github.com/Giancky79/proxmox
 
 *     systemctl status zigbee2mqtt.service
 
+se esito positivo 
+
 *     systemctl enable zigbee2mqtt.service
+
+*     systemctl start zigbee2mqtt
+
+questo per visionare log in tempo reale 
+
+*     journalctl -u zigbee2mqtt.service -f
 
 ***
 
 AGGIORNAMENTO
 
-*      systemctl stop zigbee2mqtt
-
 *      cd /opt/zigbee2mqtt
 
-*      cp -R data data-backup
+*      nano update.sh
 
-*      git pull
+all’interno va eliminato tutti i sudo che trovate, quando salvate, date come nome update1.sh
 
-*      npm ci
+*      ./update1.sh
+
+
 
 ***
 
