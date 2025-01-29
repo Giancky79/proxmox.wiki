@@ -172,7 +172,7 @@ all’interno va eliminato tutti i sudo che trovate, quando salvate, date come n
 
 *      ./update1.sh
 
-
+ad ogni aggiornamento andrà rifatto per proxmox
 
 ***
 
