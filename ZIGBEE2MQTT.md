@@ -113,9 +113,9 @@ installazione di zigbee2mqtt:
 
 *     pnpm run build
 
-*     nano data/configuration.yaml
+*     cp data/configuration.example.yaml data/configuration.yaml
 
-copiate come configurazione minima [questo](https://github.com/Giancky79/proxmox/blob/master/configuration.yaml)
+*     nano data/configuration.yaml
 
 *     pnpm start
 
