@@ -97,11 +97,11 @@ Conbee2
 
 installazione di zigbee2mqtt:
 
-*     apt install -y curl git
+*     apt install -y curl
 
 *     curl -fsSL https://deb.nodesource.com/setup_20.x | bash -
 
-*     apt-get install -y nodejs git make g++ gcc libsystemd-dev
+*     apt install -y nodejs git make g++ gcc libsystemd-dev
 
 *     npm install -g pnpm
       
