@@ -113,7 +113,7 @@ installazione di zigbee2mqtt:
 
 *     pnpm run build
 
-*     cp data/configuration.example.yaml data/configuration.yaml
+creare file da questo 
 
 *     nano data/configuration.yaml
 
