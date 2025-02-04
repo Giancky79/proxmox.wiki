@@ -27,7 +27,7 @@ Inserire nel file:
 *     shift+y
 *     invio
 
-*     riavviare proxmox
+*     udevadm control --reload-rules && udevadm trigger
 
 Verificare il corretto riconoscimento via shell proxmox:
 
@@ -70,7 +70,7 @@ Inserire nel file:
 *     shift+y
 *     invio
 
-*     riavviare proxmox 
+*     udevadm control --reload-rules && udevadm trigger
 
 Verificare il corretto riconoscimento via shell proxmox:
 
