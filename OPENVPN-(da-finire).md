@@ -1,6 +1,6 @@
 Info lxc:
 
-*      Debian 11
+*      Debian 12
 *      Non privilegiato 
 
 ***
@@ -24,14 +24,14 @@ Da shell proxmox aggiungere la seguente configurazione:
 
 Comandi per installazione:
 
-1.      apt update -y && apt upgrade -y && reboot
+1.      apt update; apt upgrade -y; reboot
 
 1.      wget https://git.io/vpn -O openvpn-install.sh && bash openvpn-install.sh
 
 ***
 
 configurazione
-
+da completare
 ***
 pct pull <id lxc> percorso percorso
 
